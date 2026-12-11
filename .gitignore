@@ -1,0 +1,14 @@
+# Large generated datasets and training outputs (86 GB) -- kept on the cluster, not in git
+/data/
+/runs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Checkpoints / editor / OS noise
+*.ckpt
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

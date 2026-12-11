@@ -1,0 +1,63 @@
+[gen] 2983 jobs in this shard (hf_mirror,hf_still,hf_still_mirror,hf_speed,cfgen_mirror)
+[gen] 50/2983 | 12s
+[gen] 100/2983 | 20s
+[gen] 150/2983 | 28s
+[gen] 200/2983 | 36s
+[gen] 450/2983 | 86s
+[gen] 500/2983 | 94s
+
+
+
+
+[gen] 750/2983 | 140s
+[gen] 800/2983 | 149s
+
+
+
+
+
+[gen] 1100/2983 | 203s
+
+
+[pool] a worker died (memory limit?); restarting with 16 workers
+[gen] 1250/2983 | 234s
+[gen] 1300/2983 | 241s
+[gen] 1350/2983 | 249s
+[gen] 1500/2983 | 274s
+[gen] 1550/2983 | 283s
+
+
+
+[gen] 1750/2983 | 329s
+
+
+
+[gen] 1950/2983 | 391s
+
+
+
+[gen] 2150/2983 | 449s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[gen] 2900/2983 | 628s
+[gen] 2950/2983 | 642s
+[gen] 2983/2983 | 651s
+[gen] cfgen_mirror: 712 eps | touched 658 | fell 24 | outcome {'touch': 652, 'kick': 6, 'miss': 54} | kick labels {'forward': 6}
+[gen] hf_mirror: 757 eps | touched 533 | fell 83 | outcome {'touch': 373, 'miss': 226, 'kick': 158} | kick labels {'forward': 86, 'right': 28, 'left': 35, 'back': 9}
+[gen] hf_speed: 757 eps | touched 473 | fell 139 | outcome {'touch': 299, 'miss': 285, 'kick': 173} | kick labels {'forward': 88, 'right': 38, 'left': 41, 'back': 6}
+[gen] hf_still_mirror: 757 eps | touched 464 | fell 139 | outcome {'touch': 294, 'miss': 294, 'kick': 169} | kick labels {'forward': 84, 'back': 4, 'left': 49, 'right': 32}
+[gen] saved /home/shalevshriki/g1_diffusion/data/gen/gen_2.npz: 2983 episodes, 0 errors, 675s
+slurmstepd-ece-danielsoudry5: error: Detected 2 oom_kill events in StepId=198039.batch. Some of the step tasks have been OOM Killed.

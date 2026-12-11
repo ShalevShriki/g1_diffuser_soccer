@@ -1,0 +1,68 @@
+[gen] 2983 jobs in this shard (hf_mirror,hf_still,hf_still_mirror,hf_speed,cfgen_mirror)
+[gen] 50/2983 | 15s
+[gen] 100/2983 | 23s
+[gen] 150/2983 | 31s
+[gen] 200/2983 | 39s
+[gen] 250/2983 | 46s
+
+
+
+
+
+
+
+
+[gen] 950/2983 | 168s
+[gen] 1000/2983 | 180s
+[gen] 1050/2983 | 191s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[gen] 2450/2983 | 524s
+[gen] 2500/2983 | 538s
+[gen] 2550/2983 | 551s
+[gen] 2700/2983 | 593s
+[gen] 2750/2983 | 607s
+
+[gen] 2850/2983 | 633s
+[gen] 2900/2983 | 645s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[gen] cfgen_mirror: 712 eps | touched 665 | fell 31 | foot {0: 712} | labels {'right': 176, 'forward': 452, 'none': 76, 'left': 8}
+[gen] hf_mirror: 757 eps | touched 472 | fell 56 | foot {0: 375, 1: 382} | labels {'right': 123, 'none': 316, 'forward': 165, 'back': 24, 'left': 129}
+[gen] hf_speed: 757 eps | touched 476 | fell 58 | foot {1: 387, 0: 370} | labels {'none': 318, 'left': 146, 'right': 122, 'forward': 147, 'back': 24}
+[gen] hf_still: 757 eps | touched 479 | fell 56 | foot {1: 383, 0: 374} | labels {'left': 153, 'none': 316, 'forward': 142, 'right': 126, 'back': 20}
+[gen] saved /home/shalevshriki/g1_diffusion/data/gen/gen_1.npz: 2983 episodes, 0 errors, 684s
+slurmstepd-ece-danielsoudry5: error: Detected 2 oom_kill events in StepId=197421.batch. Some of the step tasks have been OOM Killed.

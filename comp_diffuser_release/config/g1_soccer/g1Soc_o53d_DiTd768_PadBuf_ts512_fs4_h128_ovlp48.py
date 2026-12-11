@@ -1,0 +1,174 @@
+"""G1 humanoid soccer (OmniContact) planner config.
+
+Copied from config/ogb_ant_soc/og_antSoc_Ar_o19d_DiTd768_PadBuf_Ft64_ts512_fs4_h160_ovlp56MditD384.py,
+changed for the 53D whole-body G1 state (22D + pelvis roll/pitch + 29 joint angles;
+OmniContact_sim2sim/policy/omnicontact/dfu_state.py, FULL_STATE_DIM) at 10 Hz. Plans in this space are
+executed step by step by DFgen_direct (--dfu-mode direct).
+
+Environment variables:
+    G1SOCCER_DATA    path of the recorded .npz (record_kick_dataset.py)
+    G1SOCCER_LOGBASE where checkpoints go (default ~/g1_diffusion/logs; the project folder is over quota)
+    G1SOCCER_SMOKE=1 tiny run: a few hundred steps, small batch, no sampling, wandb off is up to the caller
+    G1SOCCER_STEPS / G1SOCCER_BATCH / G1SOCCER_SAVES override steps, batch size and number of checkpoints
+"""
+import os
+import os.path as osp
+
+from diffuser.utils import watch
+
+config_fn = osp.splitext(osp.basename(__file__))[0]
+
+diffusion_args_to_watch = [
+    ('prefix', ''),
+    ('config_fn', config_fn),
+    ('horizon', 'H'),
+    ('n_diffusion_steps', 'T'),
+]
+
+plan_args_to_watch = [
+    ('prefix', ''),
+    ('config_fn', config_fn),
+    ('horizon', 'H'),
+    ('n_diffusion_steps', 'T'),
+    ('value_horizon', 'V'),
+    ('discount', 'd'),
+    ('normalizer', ''),
+    ('batch_size', 'b'),
+    ('conditional', 'cond'),
+]
+
+DATA_PATH = os.environ.get('G1SOCCER_DATA', osp.expanduser('~/g1_diffusion/data/g1soccer_kick_full.npz'))
+LOGBASE = os.environ.get('G1SOCCER_LOGBASE', osp.expanduser('~/g1_diffusion/logs'))
+SMOKE = os.environ.get('G1SOCCER_SMOKE', '0') == '1'
+N_STEPS = int(float(os.environ.get('G1SOCCER_STEPS', 200 if SMOKE else 1e6)))  # total training steps
+BATCH = int(os.environ.get('G1SOCCER_BATCH', 16 if SMOKE else 128))
+N_SAVES = int(os.environ.get('G1SOCCER_SAVES', 2 if SMOKE else 10))         # checkpoints are ~1.7 GB each
+
+obs_dim = 53
+sm_horizon = 128     # 12.8 s at 10 Hz; must be divisible by frame_stack (4)
+len_ovlap = 48
+tot_horizon = sm_horizon
+
+ovlp_o_dim = 384
+ovlp_model_config = dict(
+    c_traj_hzn=len_ovlap,
+    in_dim=obs_dim,
+    out_dim=ovlp_o_dim,
+    hidden_size=ovlp_o_dim,
+    depth=8, num_heads=6, mlp_ratio=4.0,
+    tjti_enc_config=dict(frame_stack=4, w_init_type='no'),
+)
+
+di_tr_model_config = dict(
+    hidden_size=768, depth=16, num_heads=12, mlp_ratio=4.0,
+    ovlp_model_type='dit_enc',
+    st_ovlp_model_config=ovlp_model_config, end_ovlp_model_config=ovlp_model_config,
+    inpaint_token_dim=48,
+    inpaint_token_type='const',
+    t_cond_type='add',
+    frame_stack=4,
+)
+
+base = {
+    'dataset': "g1soccer-kick-v0",
+
+    'diffusion': {
+        'config_fn': '',
+        'sm_horizon': sm_horizon,
+        'tot_horizon': tot_horizon,
+
+        'model': 'ogb_task.og_models.stgl_sml_dit_1d.DiT1D_TjTi_Stgl_Cond_V1',
+        'network_config': di_tr_model_config,
+
+        'dfu_model': 'models.cd_stgl_sml_dfu.stgl_sml_diffusion_v1.Stgl_Sml_GauDiffusion_InvDyn_V1',
+        'n_diffusion_steps': 512,
+        'action_weight': 1,
+        'loss_weights': None,
+        'loss_discount': 1,
+        'predict_epsilon': False,
+        'diff_config': dict(
+            infer_deno_type='same',
+            obs_manual_loss_weights={},
+            w_loss_type='all',
+            is_direct_train=True,
+            len_ovlp_cd=len_ovlap,
+            tr_1side_drop_prob=0.20,
+            tr_inpat_prob=0.5,
+            tr_ovlp_prob=0.5,
+            tr_no_ovlp_none=False,
+            ddim_steps=30,
+        ),
+
+        'trainer_cls': 'ogb_task.ogb_maze_v1.OgB_Stgl_Sml_Trainer_v1',
+        'step_start_ema': 0,
+        'update_ema_every': 1,
+        'trainer_dict': dict(optim_type='adamw', weight_decay=0),
+
+        'renderer': 'guides.g1_soccer_render.G1SoccerRenderer_Stub',
+
+        ## dataset
+        'loader': 'datasets.ogb_dset.g1_soccer_dset.G1Soccer_SeqDataset_V1',
+        'termination_penalty': None,
+        'normalizer': 'LimitsNormalizer',
+        'preprocess_fns': [],
+        'clip_denoised': True,
+        'use_padding': True,
+        'max_path_length': 300,
+        'max_n_episodes': 200000,
+        'dataset_config': dict(
+            data_path=DATA_PATH,
+            frame_skip=5,
+            use_all_offsets=True,
+            extra_pad=16,
+            drop_fell=True,
+            drop_untouched=False,
+            obs_select_dim=tuple(range(obs_dim)),
+            contact_dims=(16, 17),
+            dset_type='g1soccer',
+        ),
+
+        ## serialization
+        'logbase': LOGBASE,
+        'prefix': 'diffusion/',
+        'exp_name': watch(diffusion_args_to_watch),
+
+        ## training
+        'n_steps_per_epoch': min(100 if SMOKE else 10000, N_STEPS),
+        'loss_type': 'l2_inv_v3',
+        'n_train_steps': N_STEPS,
+
+        'batch_size': BATCH,
+        'learning_rate': 1e-4,
+        'gradient_accumulate_every': 1,
+        'ema_decay': 0.9999,
+        'save_freq': max(1, (N_STEPS - 1) // N_SAVES),  # last step (N_STEPS-1) is a multiple, so it is saved
+        'sample_freq': 0,          # no rendering for G1 (no OGBench env)
+        'n_saves': N_SAVES,
+
+        'n_reference': 40,
+        'n_samples': 10,
+
+        'device': 'cuda',
+    },
+
+    'plan': {
+        'config_fn': '',
+        'batch_size': 1,
+        'device': 'cuda',
+
+        'horizon': tot_horizon,
+        'n_diffusion_steps': 512,
+        'normalizer': 'LimitsNormalizer',
+
+        'vis_freq': 10,
+        'logbase': LOGBASE,
+        'prefix': 'plans/release',
+        'exp_name': watch(plan_args_to_watch),
+        'suffix': '0',
+
+        'conditional': False,
+
+        'diffusion_loadpath': 'f:diffusion/H{horizon}_T{n_diffusion_steps}',
+        'diffusion_epoch': 'latest',
+    },
+}

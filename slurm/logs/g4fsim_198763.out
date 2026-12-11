@@ -1,0 +1,6 @@
+[full_eval] 640 simulator runs
+[full_eval] CFgen (scripted)       {"n": 128, "errors": 0, "kick": 7, "kick_rate": 0.055, "kick_within_30deg": 7, "touch": 76, "miss": 45, "fell": 1, "fallback": 0, "median_kick_speed": 1.61, "median_abs_heading_err": 8.3, "planner_errors": 0}
+[full_eval] km_aug8                {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 86, "miss": 42, "fell": 1, "fallback": 0, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] km_aug5                {"n": 128, "errors": 0, "kick": 1, "kick_rate": 0.008, "kick_within_30deg": 0, "touch": 80, "miss": 47, "fell": 0, "fallback": 0, "median_kick_speed": 1.53, "median_abs_heading_err": 33.7, "planner_errors": 0}
+[full_eval] km_aug12               {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 92, "miss": 36, "fell": 1, "fallback": 0, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 53d                    {"n": 128, "errors": 0, "kick": 14, "kick_rate": 0.109, "kick_within_30deg": 11, "touch": 96, "miss": 18, "fell": 1, "fallback": 3, "median_kick_speed": 1.57, "median_abs_heading_err": 6.5, "planner_errors": 0}

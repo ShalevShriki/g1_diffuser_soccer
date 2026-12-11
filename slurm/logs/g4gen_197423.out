@@ -1,0 +1,114 @@
+[gen] 2982 jobs in this shard (hf_mirror,hf_still,hf_still_mirror,hf_speed,cfgen_mirror)
+[gen] 50/2982 | 15s
+[gen] 100/2982 | 23s
+[gen] 150/2982 | 30s
+[gen] 200/2982 | 38s
+[gen] 250/2982 | 45s
+
+
+
+
+
+
+[pool] a worker died (memory limit?); restarting with 20 workers
+[gen] 950/2982 | 173s
+[gen] 1000/2982 | 187s
+[gen] 1050/2982 | 201s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[pool] a worker died (memory limit?); restarting with 13 workers
+[gen] 2550/2982 | 628s
+[gen] 2600/2982 | 642s
+[gen] 2650/2982 | 657s
+[gen] 2750/2982 | 682s
+[gen] 2800/2982 | 695s
+
+
+[gen] 2950/2982 | 733s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[gen] ERROR hf_speed case5_pickball_kick/pkick_soccer_22_207703_002.npz:
+Traceback (most recent call last):
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 93, in run
+    clip = make_clip(job)
+           ^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 66, in make_clip
+    return C.clip_from_pose(pose)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/clip_tools.py", line 115, in clip_from_pose
+    joint_pos=jp, joint_vel=np.gradient(jp, 1.0 / hz, axis=0),
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/miniforge3/envs/omnicontact/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py", line 1297, in gradient
+    raise ValueError(
+ValueError: Shape of array too small to calculate a numerical gradient, at least (edge_order + 1) elements are required.
+
+[gen] ERROR hf_speed case5_pickball_kick/pkick_soccer_22_209321_000.npz:
+Traceback (most recent call last):
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 93, in run
+    clip = make_clip(job)
+           ^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 66, in make_clip
+    return C.clip_from_pose(pose)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/clip_tools.py", line 115, in clip_from_pose
+    joint_pos=jp, joint_vel=np.gradient(jp, 1.0 / hz, axis=0),
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/miniforge3/envs/omnicontact/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py", line 1297, in gradient
+    raise ValueError(
+ValueError: Shape of array too small to calculate a numerical gradient, at least (edge_order + 1) elements are required.
+
+[gen] ERROR hf_speed case5_pickball_kick/pkick_soccer_22_209699_001.npz:
+Traceback (most recent call last):
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 93, in run
+    clip = make_clip(job)
+           ^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/gen_kicks.py", line 66, in make_clip
+    return C.clip_from_pose(pose)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/clip_tools.py", line 115, in clip_from_pose
+    joint_pos=jp, joint_vel=np.gradient(jp, 1.0 / hz, axis=0),
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/crml-prj10844/miniforge3/envs/omnicontact/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py", line 1297, in gradient
+    raise ValueError(
+ValueError: Shape of array too small to calculate a numerical gradient, at least (edge_order + 1) elements are required.
+
+[gen] cfgen_mirror: 711 eps | touched 670 | fell 17 | foot {0: 711} | labels {'forward': 461, 'right': 180, 'none': 66, 'left': 3, 'back': 1}
+[gen] hf_speed: 744 eps | touched 400 | fell 36 | foot {0: 347, 1: 372, -1: 25} | labels {'none': 387, 'right': 58, 'left': 126, 'forward': 169, 'back': 4}
+[gen] hf_still: 757 eps | touched 416 | fell 22 | foot {1: 381, 0: 333, -1: 43} | labels {'left': 127, 'none': 383, 'right': 56, 'forward': 186, 'back': 5}
+[gen] hf_still_mirror: 757 eps | touched 391 | fell 28 | foot {0: 367, 1: 350, -1: 40} | labels {'forward': 157, 'none': 401, 'right': 75, 'left': 120, 'back': 4}
+[gen] saved /home/shalevshriki/g1_diffusion/data/gen/gen_3.npz: 2969 episodes, 13 errors, 763s
+slurmstepd-ece-danielsoudry5: error: Detected 2 oom_kill events in StepId=197423.batch. Some of the step tasks have been OOM Killed.

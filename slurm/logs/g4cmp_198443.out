@@ -1,0 +1,14 @@
+[compare] 224 problems (64 cfgen asked, 333 held-out human kicks available)
+[compare] 896 simulator runs
+[compare] cfgen  B            {"n": 64, "errors": 0, "kick": 3, "kick_rate": 0.047, "kick_within_30deg": 3, "touch": 44, "miss": 17, "fell": 0, "fallback": 0, "median_kick_speed": 1.52, "median_abs_heading_err": 4.4}
+[compare] cfgen  right        {"n": 64, "errors": 0, "kick": 9, "kick_rate": 0.141, "kick_within_30deg": 7, "touch": 47, "miss": 8, "fell": 0, "fallback": 2, "median_kick_speed": 1.58, "median_abs_heading_err": 13.4}
+[compare] cfgen  right_plan   {"n": 64, "errors": 0, "kick": 4, "kick_rate": 0.062, "kick_within_30deg": 2, "touch": 43, "miss": 17, "fell": 1, "fallback": 25, "median_kick_speed": 1.53, "median_abs_heading_err": 28.1}
+[compare] cfgen  both_plan    {"n": 64, "errors": 0, "kick": 8, "kick_rate": 0.125, "kick_within_30deg": 4, "touch": 44, "miss": 12, "fell": 1, "fallback": 25, "median_kick_speed": 1.59, "median_abs_heading_err": 29.1}
+[compare] human  B            {"n": 160, "errors": 0, "kick": 76, "kick_rate": 0.475, "kick_within_30deg": 38, "touch": 70, "miss": 14, "fell": 13, "fallback": 3, "median_kick_speed": 1.99, "median_abs_heading_err": 30.1}
+[compare] human  right        {"n": 160, "errors": 0, "kick": 51, "kick_rate": 0.319, "kick_within_30deg": 22, "touch": 97, "miss": 12, "fell": 2, "fallback": 32, "median_kick_speed": 1.97, "median_abs_heading_err": 37.8}
+[compare] human  right_plan   {"n": 160, "errors": 0, "kick": 70, "kick_rate": 0.438, "kick_within_30deg": 38, "touch": 63, "miss": 27, "fell": 7, "fallback": 4, "median_kick_speed": 1.93, "median_abs_heading_err": 26.1}
+[compare] human  both_plan    {"n": 160, "errors": 0, "kick": 64, "kick_rate": 0.4, "kick_within_30deg": 31, "touch": 81, "miss": 15, "fell": 3, "fallback": 4, "median_kick_speed": 1.95, "median_abs_heading_err": 31.1}
+[compare] all    B            {"n": 224, "errors": 0, "kick": 79, "kick_rate": 0.353, "kick_within_30deg": 41, "touch": 114, "miss": 31, "fell": 13, "fallback": 3, "median_kick_speed": 1.97, "median_abs_heading_err": 28.7}
+[compare] all    right        {"n": 224, "errors": 0, "kick": 60, "kick_rate": 0.268, "kick_within_30deg": 29, "touch": 144, "miss": 20, "fell": 2, "fallback": 34, "median_kick_speed": 1.91, "median_abs_heading_err": 32.8}
+[compare] all    right_plan   {"n": 224, "errors": 0, "kick": 74, "kick_rate": 0.33, "kick_within_30deg": 40, "touch": 106, "miss": 44, "fell": 8, "fallback": 29, "median_kick_speed": 1.9, "median_abs_heading_err": 26.8}
+[compare] all    both_plan    {"n": 224, "errors": 0, "kick": 72, "kick_rate": 0.321, "kick_within_30deg": 35, "touch": 125, "miss": 27, "fell": 4, "fallback": 29, "median_kick_speed": 1.88, "median_abs_heading_err": 30.3}

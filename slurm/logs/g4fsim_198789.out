@@ -1,0 +1,4 @@
+[full_eval] 384 simulator runs
+[full_eval] CFgen (scripted)       {"n": 128, "errors": 0, "kick": 1, "kick_rate": 0.008, "kick_within_30deg": 1, "touch": 75, "miss": 52, "fell": 0, "fallback": 0, "median_kick_speed": 1.56, "median_abs_heading_err": 4.1, "planner_errors": 0}
+[full_eval] kmt_aug8               {"n": 128, "errors": 0, "kick": 3, "kick_rate": 0.023, "kick_within_30deg": 2, "touch": 100, "miss": 25, "fell": 0, "fallback": 0, "median_kick_speed": 1.59, "median_abs_heading_err": 22.8, "planner_errors": 0}
+[full_eval] 53d                    {"n": 128, "errors": 0, "kick": 14, "kick_rate": 0.109, "kick_within_30deg": 11, "touch": 96, "miss": 18, "fell": 1, "fallback": 3, "median_kick_speed": 1.57, "median_abs_heading_err": 6.5, "planner_errors": 0}

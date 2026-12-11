@@ -1,0 +1,6 @@
+[full_eval] 640 simulator runs
+[full_eval] CFgen (scripted)       {"n": 128, "errors": 0, "kick": 4, "kick_rate": 0.031, "kick_within_30deg": 4, "touch": 70, "miss": 54, "fell": 1, "fallback": 0, "median_kick_speed": 1.7, "median_abs_heading_err": 10.1, "planner_errors": 0}
+[full_eval] 4d_pin_old             {"n": 128, "errors": 0, "kick": 1, "kick_rate": 0.008, "kick_within_30deg": 1, "touch": 13, "miss": 114, "fell": 1, "fallback": 0, "median_kick_speed": 1.55, "median_abs_heading_err": 1.3, "planner_errors": 0}
+[full_eval] 4d_pin_km_aug8         {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 12, "miss": 116, "fell": 0, "fallback": 0, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 4d_pin_km_aug5         {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 16, "miss": 112, "fell": 0, "fallback": 0, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 53d                    {"n": 128, "errors": 0, "kick": 14, "kick_rate": 0.109, "kick_within_30deg": 11, "touch": 96, "miss": 18, "fell": 1, "fallback": 3, "median_kick_speed": 1.57, "median_abs_heading_err": 6.5, "planner_errors": 0}

@@ -1,0 +1,193 @@
+import sys
+import os
+
+sys.path.append('./')
+
+os.environ['PYOPENGL_PLATFORM'] = 'egl'
+os.environ['MUJOCO_GL'] = 'egl'
+
+import copy
+import os.path as osp
+from datetime import datetime
+
+import numpy as np
+import torch
+
+import diffuser.utils as utils
+from diffuser.datasets.d4rl import Is_OgB_Robot_Env
+from diffuser.ogb_task.ogb_maze_v1.ogb_stgl_sml_multi_agent_planner_v1 import (
+    OgB_Stgl_Sml_MultiAgents_MazeEnvPlanner_V1,
+)
+
+
+torch.backends.cuda.matmul.allow_tf32 = True
+torch.backends.cudnn.allow_tf32 = True
+torch.backends.cudnn.benchmark = True
+torch.use_deterministic_algorithms(True)
+
+np.set_printoptions(precision=3, suppress=True)
+
+
+class Parser(utils.Parser):
+    dataset: str = None
+    config: str = None
+    pl_seeds: str = '-1'
+    plan_n_ep: int = -100
+
+
+def main(args_train, args):
+    """Run the four-ant closest-ant parallel relay planner."""
+    ld_config = dict()
+
+    planner = OgB_Stgl_Sml_MultiAgents_MazeEnvPlanner_V1(args_train, args=args)
+    planner.setup_load(ld_config=ld_config)
+
+    print(
+        "[FourAnt Closest-Ant Parallel Relay Planner]\n"
+        f"  multi_agent_env_name     = {args.multi_agent_env_name}\n"
+        f"  num_agents               = {args.num_agents}\n"
+        f"  ma_mode                  = {args.ma_mode}\n"
+        f"  handoff_points           = {args.handoff_points}\n"
+        f"  ball_handoff_threshold   = {args.ball_handoff_threshold}\n"
+        f"  ball_goal_threshold      = {args.ball_goal_threshold}\n"
+        f"  ep_st_idx                = {args.ep_st_idx}\n"
+    )
+
+    pl_seeds = args.pl_seeds
+
+    if len(pl_seeds) == 1:
+        if Is_OgB_Robot_Env:
+            if pl_seeds[0] == -1:
+                avg_result_dict = planner.ogb_plan_once(pl_seed=None)
+            else:
+                avg_result_dict = planner.ogb_plan_once(pl_seed=pl_seeds[0])
+        else:
+            raise NotImplementedError
+    else:
+        raise NotImplementedError("This launch file currently supports one planning seed only.")
+
+    try:
+        planner.env.close()
+    except Exception:
+        pass
+
+    return avg_result_dict
+
+
+def configure_common_eval_args(args, args_train):
+    loadpath = args.logbase, args.dataset, args_train.exp_name
+    args.pl_seeds = utils.parse_seeds_str(args.pl_seeds)
+
+    args.n_batch_acc_probs = 4
+    args.is_replan = None
+    args.n_act_per_waypnt = 2
+    args.is_save_pkl = False
+    args.is_rd_agv = False
+
+    args.b_size_per_prob = 40
+    args.ev_top_n = 5
+    args.ev_pick_type = 'first'
+    args.tjb_blend_type = 'exp'
+    args.tjb_exp_beta = 2
+
+    args.var_temp = 1.0
+    args.cond_w = 2.0
+    args.use_ddim = True
+    args.ddim_eta = 1.0
+    args.ddim_steps = 50
+
+    return loadpath
+
+
+def configure_four_ant_closest_parallel_relay(args, args_train):
+    """
+    Mode D closest-ant parallel relay:
+
+        - Ant closest to the ball carries it to the current handoff.
+        - Ant closest to the current handoff (other than carrier) meets there.
+        - Roles are recomputed every timestep.
+        - When the ball reaches a handoff, advance to the next one, then final.
+    """
+    dfu_ndim = len(args_train.dataset_config['obs_select_dim'])
+
+    if 'antsoccer' not in args.dataset.lower() or 'arena' not in args.dataset.lower():
+        raise NotImplementedError(f"Expected antsoccer arena dataset, got {args.dataset}")
+
+    if dfu_ndim not in [4, 17]:
+        raise NotImplementedError(f"Expected dfu_ndim 4 or 17, got {dfu_ndim}")
+
+    args.num_agents = 4
+    args.multi_agent_env_name = "antsoccer-fourants-arena-v0"
+    args.ma_mode = "mode_d_closest_ant_parallel"
+    args.carrier_order = [1, 2, 3, 4]
+    args.initial_active_agent_id = 1
+
+    args.handoff_points = [
+        [8.0, 8.0],
+        [12.0, 12.0],
+        [16.0, 16.0],
+    ]
+
+    args.ball_handoff_threshold = 3.0
+    args.ball_goal_threshold = 2.0
+    args.ep_st_idx = 88
+
+    args.ev_n_comp = 5
+    args.ev_cp_infer_t_type = 'interleave'
+    args.is_use_subgoal_marker = True
+
+    args.is_replan = 'ada_dist'
+    args.n_act_per_waypnt = 1
+    args.repl_ada_dist_cfg = dict(
+        max_n_repl=10,
+        thres=4,
+        type='m_2',
+        ada_dist_minus_n_wp=50,
+        cond_2_extra=50,
+        n_max_steps=5000,
+        used_idxs=(0, 1),
+    )
+
+    args.inv_epoch = 'latest'
+    args.is_inv_train_mode = True
+    args.repl_wp_cfg = {}
+
+
+if __name__ == '__main__':
+    args_train = Parser().parse_args('diffusion')
+    args = Parser().parse_args('plan')
+
+    assert Is_OgB_Robot_Env
+
+    loadpath = configure_common_eval_args(args, args_train)
+    configure_four_ant_closest_parallel_relay(args, args_train)
+
+    latest_e = utils.get_latest_epoch(loadpath)
+    depoch_list = [latest_e]
+
+    if args.is_replan == 'ada_dist':
+        args.env_n_max_steps = args.repl_ada_dist_cfg['n_max_steps']
+    else:
+        args.env_n_max_steps = None
+
+    handoff_tag = "-".join(
+        [f"{p[0]:.1f}_{p[1]:.1f}" for p in args.handoff_points]
+    )
+    sub_dir = (
+        f'{datetime.now().strftime("%y%m%d-%H%M%S-%f")[:-3]}'
+        f'-fourantClosestParallel'
+        f'-nm{int(args.plan_n_ep)}'
+        f'-ems{args.env_n_max_steps // 1000}k'
+        f'-ncp{args.ev_n_comp}'
+        f'-handoffs{handoff_tag}'
+        f'-rad{args.ball_handoff_threshold:.1f}'
+        f'-evSd{",".join([str(sd) for sd in args.pl_seeds])}'
+        f'-st{args.ep_st_idx}'
+    )
+
+    args.savepath = osp.join(args.savepath, sub_dir)
+
+    for epoch in depoch_list:
+        args_train.diffusion_epoch = epoch
+        args.diffusion_epoch = epoch
+        main(copy.deepcopy(args_train), copy.deepcopy(args))

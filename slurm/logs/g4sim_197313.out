@@ -1,0 +1,579 @@
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+[runner] xml_path: /home/projects/crml-prj10844/g1_4d_mlp/OmniContact_sim2sim/g1_description/omnicontact_kick_ball.xml
+[runner] ball rolling friction 0.0175 (condim 6)
+[runner] task: kickball | box half dims: [0.10000000149011612, 0.10000000149011612, 0.10000000149011612] | bbox full dims: [0.20000000298023224, 0.20000000298023224, 0.20000000298023224] | replan: False
+{"name": "A: CFgen", "n": 64, "touched": 50, "fell": 0, "fallbacks": 0, "ball_moved": 40, "median_abs_heading_err_deg": 14.917357921600342, "median_ball_speed_end": 1.756415323267626e-05}
+{"name": "B: perfect 53D plan", "n": 64, "touched": 50, "fell": 1, "fallbacks": 1, "ball_moved": 41, "median_abs_heading_err_deg": 18.894365310668945, "median_ball_speed_end": 6.698217950730529e-08}
+{"name": "C: recorded 4D -> MLP", "n": 64, "touched": 42, "fell": 0, "fallbacks": 1, "ball_moved": 33, "median_abs_heading_err_deg": 10.517602920532227, "median_ball_speed_end": 3.98501679267072e-08}

@@ -1,0 +1,4 @@
+[full_eval] 384 simulator runs
+[full_eval] CFgen (scripted)       {"n": 128, "errors": 0, "kick": 3, "kick_rate": 0.023, "kick_within_30deg": 3, "touch": 76, "miss": 49, "fell": 0, "fallback": 0, "median_kick_speed": 1.61, "median_abs_heading_err": 4.5, "planner_errors": 0}
+[full_eval] 4d_plan_v2             {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 59, "miss": 69, "fell": 1, "fallback": 69, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 4d_mlp_v2              {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 97, "miss": 31, "fell": 2, "fallback": 127, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}

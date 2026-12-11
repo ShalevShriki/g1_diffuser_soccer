@@ -1,0 +1,5 @@
+[full_eval] 512 simulator runs
+[full_eval] CFgen (scripted)       {"n": 128, "errors": 0, "kick": 8, "kick_rate": 0.062, "kick_within_30deg": 7, "touch": 68, "miss": 52, "fell": 0, "fallback": 0, "median_kick_speed": 1.54, "median_abs_heading_err": 16.8, "planner_errors": 0}
+[full_eval] 4d_mlp_contact         {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 94, "miss": 34, "fell": 2, "fallback": 127, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 4d_plan_contact        {"n": 128, "errors": 0, "kick": 0, "kick_rate": 0.0, "kick_within_30deg": 0, "touch": 17, "miss": 111, "fell": 0, "fallback": 0, "median_kick_speed": null, "median_abs_heading_err": null, "planner_errors": 0}
+[full_eval] 53d                    {"n": 128, "errors": 0, "kick": 13, "kick_rate": 0.102, "kick_within_30deg": 11, "touch": 105, "miss": 10, "fell": 3, "fallback": 3, "median_kick_speed": 1.57, "median_abs_heading_err": 12.1, "planner_errors": 0}

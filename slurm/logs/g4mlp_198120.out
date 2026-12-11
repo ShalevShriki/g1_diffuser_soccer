@@ -1,0 +1,29 @@
+name, memory.total [MiB]
+NVIDIA RTX A6000, 49140 MiB
+[build] /home/shalevshriki/g1_diffusion/data/g1soccer_kick_big.npz: done (labels: yes, mirrored to right foot: 0)
+[build] /home/shalevshriki/g1_diffusion/data/gen/gen_0.npz: done (labels: yes, mirrored to right foot: 0)
+[build] /home/shalevshriki/g1_diffusion/data/gen/gen_1.npz: done (labels: yes, mirrored to right foot: 0)
+[build] /home/shalevshriki/g1_diffusion/data/gen/gen_2.npz: done (labels: yes, mirrored to right foot: 0)
+[build] /home/shalevshriki/g1_diffusion/data/gen/gen_3.npz: done (labels: yes, mirrored to right foot: 0)
+[build] /home/shalevshriki/g1_diffusion/data/g1soccer_kick_big_heldout.npz: done (labels: yes, mirrored to right foot: 0)
+[build] train: {'samples': 6364072, 'episodes': 10131, 'in_dim': 172, 'out_dim': 180}
+[build] val: {'samples': 975654, 'episodes': 1418, 'in_dim': 172, 'out_dim': 180}
+[build] test: {'samples': 1189175, 'episodes': 1864, 'in_dim': 172, 'out_dim': 180}
+/home/projects/crml-prj10844/g1_4d_mlp/g1_4d/train_mlp.py:26: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  X = torch.from_numpy(np.load(os.path.join(d, f"X_{split}.npy"), mmap_mode="r")[:]).to(device)
+[train] loaded train (6364072, 172) val (975654, 172) in 6s
+[train] model 0.71M params, in 172 out 180
+{"step": 2000, "sec": 6, "loss": 0.23688, "l_cont": 0.21638, "l_con": 0.10248, "val_mse_n": 0.2255, "val_dof_rmse_deg": 3.31234, "val_dyaw_mae_deg": 1.79887, "val_contact_prec": 0.5687, "val_contact_rec": 0.9556, "val_contact_f1": 0.713}
+{"step": 4000, "sec": 11, "loss": 0.19831, "l_cont": 0.18399, "l_con": 0.07158, "val_mse_n": 0.21554, "val_dof_rmse_deg": 3.27352, "val_dyaw_mae_deg": 1.76931, "val_contact_prec": 0.5814, "val_contact_rec": 0.9546, "val_contact_f1": 0.7227}
+{"step": 6000, "sec": 16, "loss": 0.21171, "l_cont": 0.19721, "l_con": 0.07249, "val_mse_n": 0.2063, "val_dof_rmse_deg": 3.26972, "val_dyaw_mae_deg": 1.69744, "val_contact_prec": 0.5698, "val_contact_rec": 0.9324, "val_contact_f1": 0.7073}
+{"step": 8000, "sec": 21, "loss": 0.2041, "l_cont": 0.18956, "l_con": 0.07266, "val_mse_n": 0.20711, "val_dof_rmse_deg": 3.29917, "val_dyaw_mae_deg": 1.69572, "val_contact_prec": 0.5972, "val_contact_rec": 0.9215, "val_contact_f1": 0.7247}
+{"step": 10000, "sec": 26, "loss": 0.18987, "l_cont": 0.17691, "l_con": 0.06479, "val_mse_n": 0.20846, "val_dof_rmse_deg": 3.31418, "val_dyaw_mae_deg": 1.68791, "val_contact_prec": 0.6101, "val_contact_rec": 0.9478, "val_contact_f1": 0.7423}
+{"step": 12000, "sec": 31, "loss": 0.19423, "l_cont": 0.17989, "l_con": 0.07165, "val_mse_n": 0.20283, "val_dof_rmse_deg": 3.28547, "val_dyaw_mae_deg": 1.67551, "val_contact_prec": 0.6014, "val_contact_rec": 0.9125, "val_contact_f1": 0.725}
+{"step": 14000, "sec": 36, "loss": 0.18551, "l_cont": 0.17209, "l_con": 0.06707, "val_mse_n": 0.20554, "val_dof_rmse_deg": 3.28074, "val_dyaw_mae_deg": 1.66672, "val_contact_prec": 0.6114, "val_contact_rec": 0.9297, "val_contact_f1": 0.7377}
+{"step": 16000, "sec": 41, "loss": 0.18, "l_cont": 0.16756, "l_con": 0.0622, "val_mse_n": 0.20427, "val_dof_rmse_deg": 3.26504, "val_dyaw_mae_deg": 1.64647, "val_contact_prec": 0.6124, "val_contact_rec": 0.9285, "val_contact_f1": 0.738}
+{"step": 18000, "sec": 46, "loss": 0.18707, "l_cont": 0.17476, "l_con": 0.06154, "val_mse_n": 0.20344, "val_dof_rmse_deg": 3.25555, "val_dyaw_mae_deg": 1.63323, "val_contact_prec": 0.6181, "val_contact_rec": 0.9413, "val_contact_f1": 0.7462}
+{"step": 20000, "sec": 51, "loss": 0.18553, "l_cont": 0.17336, "l_con": 0.06084, "val_mse_n": 0.20388, "val_dof_rmse_deg": 3.25762, "val_dyaw_mae_deg": 1.63099, "val_contact_prec": 0.6155, "val_contact_rec": 0.9377, "val_contact_f1": 0.7432}
+[train] summary {"best_step": 12000, "val": {"mse_n": 0.20282794496616086, "dof_rmse_deg": 3.285466451893194, "dyaw_mae_deg": 1.6755121152855528, "contact_prec": 0.6014, "contact_rec": 0.9125, "contact_f1": 0.725}, "params_M": 0.71, "train_samples": 6364072, "minutes": 0.9, "test": {"mse_n": 0.34405645628024367, "dof_rmse_deg": 4.700096040005213, "dyaw_mae_deg": 2.276408141560624, "contact_prec": 0.5665, "contact_rec": 0.9231, "contact_f1": 0.7021}}
+cfgen_val {"n": 200, "dof_rmse_deg_median": 1.5105, "pelvis_z_err_median": 0.0006, "heading_err_deg_median": 5.2458, "heading_err_at_contact_deg_median": 5.0857, "contact_dt_s_median": 0.1, "reach_m_median": 0.0737, "rec_reach_m_median": 0.1534, "reach_excess_m_median": -0.074, "contact_found_frac": 0.99, "foot_ok_frac": 0.99, "reach_lt_0.15_frac": 0.825, "reach_lt_0.22_frac": 0.94, "plausible_kick_frac": 0.965}
+hf_val {"n": 200, "dof_rmse_deg_median": 16.9582, "pelvis_z_err_median": 0.0123, "heading_err_deg_median": 30.3148, "heading_err_at_contact_deg_median": 17.8194, "contact_dt_s_median": 0.4, "reach_m_median": 0.2687, "rec_reach_m_median": 0.2096, "reach_excess_m_median": 0.0625, "contact_found_frac": 0.905, "foot_ok_frac": 0.645, "reach_lt_0.15_frac": 0.189, "reach_lt_0.22_frac": 0.459, "plausible_kick_frac": 0.26}
+hf_test {"n": 200, "dof_rmse_deg_median": 16.4524, "pelvis_z_err_median": 0.0124, "heading_err_deg_median": 23.6819, "heading_err_at_contact_deg_median": 15.3131, "contact_dt_s_median": 0.2, "reach_m_median": 0.3073, "rec_reach_m_median": 0.194, "reach_excess_m_median": 0.0755, "contact_found_frac": 0.96, "foot_ok_frac": 0.73, "reach_lt_0.15_frac": 0.185, "reach_lt_0.22_frac": 0.31, "plausible_kick_frac": 0.37}

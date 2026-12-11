@@ -1,0 +1,63 @@
+[gen] 2983 jobs in this shard (hf_mirror,hf_still,hf_still_mirror,hf_speed,cfgen_mirror)
+[gen] 50/2983 | 13s
+[gen] 100/2983 | 21s
+[gen] 150/2983 | 28s
+[gen] 200/2983 | 38s
+[gen] 450/2983 | 89s
+[gen] 500/2983 | 98s
+[gen] 550/2983 | 110s
+
+
+
+
+[gen] 800/2983 | 159s
+[gen] 850/2983 | 168s
+
+
+
+
+[gen] 1100/2983 | 217s
+
+
+[gen] 1200/2983 | 242s
+[gen] 1250/2983 | 249s
+[gen] 1300/2983 | 258s
+[gen] 1350/2983 | 266s
+[gen] 1500/2983 | 292s
+[gen] 1550/2983 | 300s
+
+
+
+[gen] 1750/2983 | 344s
+
+
+
+[gen] 1950/2983 | 405s
+
+
+
+
+
+
+
+[gen] 2350/2983 | 515s
+
+
+
+
+
+
+
+
+
+
+
+
+[gen] 2950/2983 | 651s
+[gen] 2983/2983 | 661s
+[gen] cfgen_mirror: 712 eps | touched 665 | fell 31 | outcome {'touch': 660, 'miss': 47, 'kick': 5} | kick labels {'forward': 4, 'left': 1}
+[gen] hf_mirror: 757 eps | touched 532 | fell 88 | outcome {'touch': 367, 'miss': 225, 'kick': 165} | kick labels {'forward': 97, 'right': 28, 'left': 28, 'back': 12}
+[gen] hf_speed: 757 eps | touched 481 | fell 148 | outcome {'miss': 277, 'touch': 316, 'kick': 164} | kick labels {'forward': 93, 'left': 35, 'right': 29, 'back': 7}
+[gen] hf_still: 757 eps | touched 458 | fell 122 | outcome {'touch': 299, 'miss': 300, 'kick': 158} | kick labels {'forward': 91, 'left': 39, 'right': 26, 'back': 2}
+[gen] saved /home/shalevshriki/g1_diffusion/data/gen/gen_1.npz: 2983 episodes, 0 errors, 684s
+slurmstepd-ece-danielsoudry5: error: Detected 2 oom_kill events in StepId=198038.batch. Some of the step tasks have been OOM Killed.
