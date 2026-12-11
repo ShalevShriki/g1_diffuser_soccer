@@ -129,3 +129,10 @@ python g1_4d/sim_eval.py runs/dev/mlp.npz --n 4 --workers 4
 ```
 
 Progress and results: [PROGRESS.md](PROGRESS.md).
+
+## Repository
+
+GitHub: https://github.com/ShalevShriki/G1_4d_mlp (private). Git holds the code, configs, slurm scripts and
+docs. `data/` (70 GB) and `runs/` (16 GB of checkpoints and videos) stay on the cluster and are listed in
+`.gitignore`. `OmniContact_sim2sim/` is copied in as plain files, including our local changes, from
+https://github.com/Ingrid789/OmniContact_sim2sim (its own `.git` is kept locally but not pushed).

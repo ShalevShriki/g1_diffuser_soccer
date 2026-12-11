@@ -543,3 +543,10 @@ which action is running at every step.
   `~/g1_diffusion/data/dribble/dribble_v2{_fast,}.npz`).
 - Not covered yet: trapping a rolling ball (HF clips have receives: `ep_kick_after_trap`), passing to a moving
   target, turning with the ball at the feet.
+
+### 2026-12-11 — pushed to GitHub
+
+New git repo for this folder, pushed to https://github.com/ShalevShriki/G1_4d_mlp (588 files, 222 MB on
+disk, 89 MB packed). Excluded via `.gitignore`: `data/` (70 GB), `runs/` (16 GB), Python caches.
+`OmniContact_sim2sim/` is vendored as plain files with our uncommitted changes (222 files), not as a
+submodule, so a clone has everything needed to run. Checkpoints still live only on the cluster.
