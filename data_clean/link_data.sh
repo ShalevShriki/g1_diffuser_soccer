@@ -80,7 +80,7 @@ while IFS='|' read -r path target; do
 done < <(awk -F'\t' 'NR > 1 { print $1 "|" $2 }' "$HERE/LINKS.tsv")
 
 if [ "$DEST" != "$HERE" ]; then  # bring the docs along
-  for f in README.md MANIFEST.tsv LINKS.tsv MD5SUMS MD5SUMS.old_ckpt TARS.md5 link_data.sh upload_to_drive.sh fetch_from_drive.sh; do
+  for f in README.md MANIFEST.tsv LINKS.tsv MD5SUMS MD5SUMS.old_ckpt TARS.md5 link_data.sh upload_to_cloud.sh fetch_from_cloud.sh; do
     [ -f "$HERE/$f" ] && cp "$HERE/$f" "$DEST/$f"
   done
 fi

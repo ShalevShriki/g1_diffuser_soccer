@@ -1,25 +1,25 @@
 #!/usr/bin/env bash
-# Download data_clean/ from Google Drive, unpack the tar files and check every file.
+# Download data_clean/ from the cloud copy, unpack the tar files and check every file.
+# The copy is on OneDrive (Technion Microsoft 365 account), folder G1_4d_mlp_data_clean (README section 0).
 #
-#   bash data_clean/fetch_from_drive.sh [DEST]     DEST defaults to the folder this script is in
+#   bash data_clean/fetch_from_cloud.sh [DEST]     DEST defaults to the folder this script is in
 #
-# Needs rclone (https://rclone.org) with a Google Drive remote that can see the folder (README section 0).
-#   REMOTE=gdrive:G1_4d_mlp_data_clean   the Drive folder (default)
-#   SHARED=1         the folder was shared with you and is not in your own Drive (adds --drive-shared-with-me)
-#   NO_DOWNLOAD=1    you already downloaded the folder some other way (Drive web page): only unpack and check
-#   KEEP_TARS=1      keep the .tar files after unpacking
-# Needs about 60 GB free while unpacking (the tars are deleted one by one after their md5 check).
+#   REMOTE=onedrive:G1_4d_mlp_data_clean   rclone remote (https://rclone.org) that can see the folder
+#   RCLONE_ARGS="..."  extra rclone options
+#   NO_DOWNLOAD=1      you already downloaded the folder another way (OneDrive web page): only unpack and check
+#   KEEP_TARS=1        keep the .tar files after unpacking
+# Needs about 70 GB free (each tar is deleted after its md5 check and unpacking).
 set -euo pipefail
 
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 DEST=$(realpath -m "${1:-$HERE}")
-REMOTE=${REMOTE:-gdrive:G1_4d_mlp_data_clean}
+REMOTE=${REMOTE:-onedrive:G1_4d_mlp_data_clean}
 mkdir -p "$DEST"
 
 if [ "${NO_DOWNLOAD:-}" != 1 ]; then
   command -v rclone >/dev/null || { echo "rclone not found (README section 0)" >&2; exit 1; }
-  extra=(); [ "${SHARED:-}" = 1 ] && extra=(--drive-shared-with-me)
-  rclone copy "$REMOTE" "$DEST" "${extra[@]}" --transfers 4 --stats 2m --stats-one-line --retries 5
+  # shellcheck disable=SC2086
+  rclone copy "$REMOTE" "$DEST" ${RCLONE_ARGS:-} --transfers 4 --stats 2m --stats-one-line --retries 5
 fi
 cd "$DEST"
 

@@ -2,14 +2,14 @@
 
 This folder holds every data file used to train the current best G1 soccer model (walk → dribble → kick).
 It also has the files those were built from, and the recipe for each. Written 2026-12-20; the git copy, the md5 lists
-and the Drive scripts (section 0) were added the same day.
+and the cloud copy on OneDrive (section 0) were added the same day.
 
 The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_40000` = 80k steps)**, plus the reference MLP
 **`mlp6d_taps_aug8`**, plus the frozen CF-Track tracker. Code: `/home/projects/crml-prj10844/g1_4d_mlp` (README.md and PROGRESS.md there).
 
 - **The same folder is in three places** (section 0): on the cluster (`~/g1_diffusion/data_clean`, all the data), in git
-  (`data_clean/` of the GitHub repo `ShalevShriki/g1_diffuser_soccer`, formerly G1_4d_mlp: this README, the file lists, the scripts, no data) and on Google Drive
-  (folder `G1_4d_mlp_data_clean`: all the data, for use off the cluster).
+  (`data_clean/` of the GitHub repo `ShalevShriki/g1_diffuser_soccer`, formerly G1_4d_mlp: this README, the file lists, the scripts, no data) and on OneDrive
+  (Technion Microsoft 365 account, folder `G1_4d_mlp_data_clean`: all the data, for use off the cluster).
 - **On the cluster nothing is a copy.** Every data file is a *hard link* to the file in `~/g1_diffusion/data/`: the same bytes, using
   no extra disk space. Folders named `*_symlinks` hold symlinks into the project (hard links across that border are refused).
 - The project path `/home/projects/crml-prj10844/g1_4d_mlp/data_clean` is a symlink to this folder.
@@ -24,30 +24,35 @@ The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_4
 | Cluster: `~/g1_diffusion/data_clean` (= `g1_4d_mlp/data_clean` in the project) | everything, as hard links and symlinks | already there |
 | Cluster: any git checkout of the repo, e.g. `~/g1_diffusion/G1_4d_mlp_repo` | the same, rebuilt from the originals | `bash data_clean/link_data.sh` |
 | git: `data_clean/` of `git@github.com:ShalevShriki/g1_diffuser_soccer.git` (the old name G1_4d_mlp redirects) | this README, `MANIFEST.tsv`, `MD5SUMS`, `LINKS.tsv`, `TARS.md5`, the scripts, the empty folders | `git clone` |
-| Google Drive: folder `G1_4d_mlp_data_clean` | everything (~65 GB): data, the two models we use, the human clips | `bash data_clean/fetch_from_drive.sh` |
+| OneDrive (Technion Microsoft 365): folder `G1_4d_mlp_data_clean` | everything (76 GB): data, the two models with all 5 checkpoints of the 14D run, the human clips | `bash data_clean/fetch_from_cloud.sh` |
 
-**Status 2026-12-20: the Drive copy is not uploaded yet.** The scripts use rclone, which still has to be installed on the
-cluster and given access to the Drive. Until then the data exists only on the cluster.
+**Status: uploaded 2026-12-20 (09:32-10:12 from the login node, ~40 MB/s): 87 files, 76.4 GB (71.1 GiB).** `rclone check`
+found 0 differences for all 87 (OneDrive's QuickXorHash of each file against the file on the cluster). Only the account owner
+sees the folder until it is shared from OneDrive.
 
 **`link_data.sh` (cluster).** Hard-links every row of `MANIFEST.tsv` from its `original_path` (and its `.parts` folder when
 `parts_files` is filled), symlinks the rows of `LINKS.tsv` (models, human clips), and makes a symlink wherever a hard link is
 refused. It never deletes and leaves existing files alone; at the end it checks every size. `CHECK=md5` also checks every md5
 (a few minutes). Originals of another user: `G1_HOME=/home/<owner>/g1_diffusion`.
 
-**On Drive** the folder looks like this one, with three differences:
-- the `*_symlinks` folders hold real files;
-- every `<file>.parts` folder is one file `<file>.parts.tar` (70,800 small pickles are far too slow on Drive), and
-  `0_sources_symlinks/OmniContact-Dataset` is `OmniContact-Dataset.tar`. Their md5s are in `TARS.md5`;
-- of the 14D run only the checkpoint we use (`state_40000.pt`) and its configs are there. The other 4 (7.2 GB, `MD5SUMS.old_ckpt`)
-  only if the upload ran with `ALL_CKPT=1`.
+**On OneDrive** the folder looks like this one, with two differences:
+- the `*_symlinks` folders hold real files (the 14D run folder with all 5 checkpoints; `MD5SUMS.old_ckpt` has the 4 we do not use);
+- every `<file>.parts` folder is one file `<file>.parts.tar` (70,800 small pickles are far too slow in the cloud), and
+  `0_sources_symlinks/OmniContact-Dataset` is `OmniContact-Dataset.tar`. Their md5s are in `TARS.md5`.
 
-**Upload (cluster, once).** Make an rclone remote named `gdrive` (`rclone config`, storage `drive`; on the cluster answer "n" to
-"auto config" and run `rclone authorize "drive"` on a computer with a browser), then `bash data_clean/upload_to_drive.sh` and
-commit the new `TARS.md5`. The tars are streamed (no extra disk); running it again resumes; it ends with an md5 check on Drive.
+**rclone** (https://rclone.org) is installed on the cluster in `~/.local/bin/rclone` (v1.76.1, checksum checked), with the remote
+`onedrive` (`~/.config/rclone/rclone.conf`). Google Drive was tried first: rclone's shared Google app was over Google's sign-in
+limit, and a free Gmail Drive holds only 15 GB. A new remote: `rclone config create onedrive onedrive`, then log in with the
+Technion account in the browser that opens (from Cursor the link opens on your own computer; port 53682 must be forwarded).
 
-**Download (anywhere).** rclone with a Drive remote that sees the folder (`SHARED=1` if it was shared with you), then
-`bash data_clean/fetch_from_drive.sh [DEST]`: downloads, checks the tars' md5, unpacks them, checks every file against `MD5SUMS`.
-Downloaded through the Drive web page instead: put the files in place and run it with `NO_DOWNLOAD=1`. Needs ~65 GB free.
+**Upload (cluster, once).** `bash data_clean/upload_to_cloud.sh` (default `REMOTE=onedrive:G1_4d_mlp_data_clean`), then commit
+the new `TARS.md5`. It writes the tars to the login node's local disk first (`STAGE`, ~22 GB, removed at the end), uploads
+everything, and ends with `rclone check`: every file in the cloud is compared with the local one (size and OneDrive's hash).
+Running it again resumes. `NO_OLD_CKPT=1` / `NO_SOURCES=1` leave out the unused checkpoints / the human clips.
+
+**Download (anywhere).** With rclone and a remote that sees the folder: `bash data_clean/fetch_from_cloud.sh [DEST]` downloads,
+checks the tars' md5, unpacks them and checks every file against `MD5SUMS`. Without rclone: the owner shares the folder in
+OneDrive; download it from the OneDrive web page, put the files in place and run the script with `NO_DOWNLOAD=1`. Needs ~80 GB free.
 After a download the 14D checkpoint still opens `~/g1_diffusion/data/multistage_v4.npz` and `.planner.npz` (pitfall 1):
 make that folder and symlink both files into it.
 
@@ -94,7 +99,7 @@ The settings of the first rows are not in the project code. They are in `~/g1_di
 ```
 data_clean/
 ├── README.md, MANIFEST.tsv, MD5SUMS (+ .old_ckpt), LINKS.tsv, TARS.md5   docs and file lists (also in git)
-├── link_data.sh, upload_to_drive.sh, fetch_from_drive.sh                   section 0
+├── link_data.sh, upload_to_cloud.sh, fetch_from_cloud.sh                   section 0
 ├── 0_sources_symlinks/OmniContact-Dataset     human soccer clips (Hugging Face), the root of all recorded kicks
 ├── 1_kick/                                    walk -> ONE kick, no dribbling
 │   ├── a_recorded/          g1soccer_kick_big.npz (+ _heldout)     CFgen + human kicks replayed through CF-Track
