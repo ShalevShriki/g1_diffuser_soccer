@@ -8,7 +8,7 @@ The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_4
 **`mlp6d_taps_aug8`**, plus the frozen CF-Track tracker. Code: `/home/projects/crml-prj10844/g1_4d_mlp` (README.md and PROGRESS.md there).
 
 - **The same folder is in three places** (section 0): on the cluster (`~/g1_diffusion/data_clean`, all the data), in git
-  (`data_clean/` of the G1_4d_mlp repo: this README, the file lists, the scripts, no data) and on Google Drive
+  (`data_clean/` of the GitHub repo `ShalevShriki/g1_diffuser_soccer`, formerly G1_4d_mlp: this README, the file lists, the scripts, no data) and on Google Drive
   (folder `G1_4d_mlp_data_clean`: all the data, for use off the cluster).
 - **On the cluster nothing is a copy.** Every data file is a *hard link* to the file in `~/g1_diffusion/data/`: the same bytes, using
   no extra disk space. Folders named `*_symlinks` hold symlinks into the project (hard links across that border are refused).
@@ -22,8 +22,8 @@ The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_4
 | Where | What | How to get it |
 |---|---|---|
 | Cluster: `~/g1_diffusion/data_clean` (= `g1_4d_mlp/data_clean` in the project) | everything, as hard links and symlinks | already there |
-| Cluster: any git checkout of G1_4d_mlp, e.g. `~/g1_diffusion/G1_4d_mlp_repo` | the same, rebuilt from the originals | `bash data_clean/link_data.sh` |
-| git: `data_clean/` of `git@github.com:ShalevShriki/G1_4d_mlp.git` | this README, `MANIFEST.tsv`, `MD5SUMS`, `LINKS.tsv`, `TARS.md5`, the scripts, the empty folders | `git clone` |
+| Cluster: any git checkout of the repo, e.g. `~/g1_diffusion/G1_4d_mlp_repo` | the same, rebuilt from the originals | `bash data_clean/link_data.sh` |
+| git: `data_clean/` of `git@github.com:ShalevShriki/g1_diffuser_soccer.git` (the old name G1_4d_mlp redirects) | this README, `MANIFEST.tsv`, `MD5SUMS`, `LINKS.tsv`, `TARS.md5`, the scripts, the empty folders | `git clone` |
 | Google Drive: folder `G1_4d_mlp_data_clean` | everything (~65 GB): data, the two models we use, the human clips | `bash data_clean/fetch_from_drive.sh` |
 
 **Status 2026-12-20: the Drive copy is not uploaded yet.** The scripts use rclone, which still has to be installed on the
