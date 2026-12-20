@@ -1,0 +1,4 @@
+path	target
+0_sources_symlinks/OmniContact-Dataset	/home/projects/crml-prj10844/data/OmniContact-Dataset
+6_models_symlinks/diffusion14d_ms_v4	/home/projects/crml-prj10844/g1_4d_mlp/runs/diffusion14d_ms_v4/g1soccer-kick-v0/diffusion/g1Soc_o14d_DiTd768_PadBuf_ts512_fs4_h128_ovlp48_T512
+6_models_symlinks/mlp6d_taps_aug8	/home/projects/crml-prj10844/g1_4d_mlp/runs/mlp6d_taps_aug8

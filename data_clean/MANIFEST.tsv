@@ -1,0 +1,49 @@
+path	bytes	episodes	good_episodes	hours_at_50Hz	parts_files	original_path
+1_kick/a_recorded/g1soccer_kick_big.npz	357427802	5016		16.0		~/g1_diffusion/data/g1soccer_kick_big.npz
+1_kick/a_recorded/g1soccer_kick_big_heldout.npz	83737129	642		2.2		~/g1_diffusion/data/g1soccer_kick_big_heldout.npz
+1_kick/b_generated/gen_0.npz	325950311	2983		11.0		~/g1_diffusion/data/gen/gen_0.npz
+1_kick/b_generated/gen_1.npz	329465031	2983		11.0		~/g1_diffusion/data/gen/gen_1.npz
+1_kick/b_generated/gen_2.npz	328156161	2983		11.0		~/g1_diffusion/data/gen/gen_2.npz
+1_kick/b_generated/gen_3.npz	324018950	2982		11.0		~/g1_diffusion/data/gen/gen_3.npz
+1_kick/c_strict_right_foot/g1soccer_kicks_right.npz	266356977	1994		4.5		~/g1_diffusion/data/g1soccer_kicks_right.npz
+1_kick/d_walk_joined_to_kick/g1soccer_kicks_joined_clean.npz	1115541254	7734		18.8		~/g1_diffusion/data/g1soccer_kicks_joined_clean.npz
+1_kick/e_kick_library/kick_library.npz	51876924					~/g1_diffusion/data/kick_library.npz
+1_kick/e_kick_library/kick_library_stats.npz	17508					~/g1_diffusion/data/kick_library_stats.npz
+2_walk/walk_0.npz	35295431	2000	1490	7.3		~/g1_diffusion/data/walk/walk_0.npz
+2_walk/walk_1.npz	34696927	2000	1447	7.2		~/g1_diffusion/data/walk/walk_1.npz
+3_dribble/a_taps_only/dribble_v2.npz	118722861	2000	720	13.9		~/g1_diffusion/data/dribble/dribble_v2.npz
+3_dribble/a_taps_only/dribble_v2_fast.npz	107811337	2000	659	13.0		~/g1_diffusion/data/dribble/dribble_v2_fast.npz
+3_dribble/b_dribble_then_kick/dk2_0.npz	467377712	6000	2139	37.9	6000	~/g1_diffusion/data/dribble_kick/dk2_0.npz
+3_dribble/b_dribble_then_kick/dk2_1.npz	470037590	6000	2172	38.0	6000	~/g1_diffusion/data/dribble_kick/dk2_1.npz
+3_dribble/b_dribble_then_kick/dk_thr234.npz	385731395	6000	1061	31.7	6000	~/g1_diffusion/data/dribble_kick/dk_thr234.npz
+3_dribble/c_recovery_ball_moved/bump_0.npz	468207690	6000	2051	37.9	6000	~/g1_diffusion/data/dribble_kick/bump_0.npz
+3_dribble/c_recovery_ball_moved/bump_1.npz	469905891	6000	2055	38.1	6000	~/g1_diffusion/data/dribble_kick/bump_1.npz
+3_dribble/d_heldout_never_trained/held_bump.npz	188438412	2400	803	15.2	2400	~/g1_diffusion/data/dribble_kick/held_bump.npz
+3_dribble/d_heldout_never_trained/held_plain.npz	187487410	2400	822	15.2	2400	~/g1_diffusion/data/dribble_kick/held_plain.npz
+4_diffusion14d_train/heldout_v4.npz	634072595	1626		9.8		~/g1_diffusion/data/heldout_v4.npz
+4_diffusion14d_train/multistage_v4.npz	5387492377	18830		82.9		~/g1_diffusion/data/multistage_v4.npz
+4_diffusion14d_train/multistage_v4.planner.npz	28964130	18830		82.9		~/g1_diffusion/data/multistage_v4.planner.npz
+5_mlp_train/kick_labels_symlinks/labels_g1soccer_kick_big.npz	38512	5016		16.0		/home/projects/crml-prj10844/g1_4d_mlp/data/labels_g1soccer_kick_big.npz
+5_mlp_train/kick_labels_symlinks/labels_g1soccer_kick_big_heldout.npz	7794	642		2.2		/home/projects/crml-prj10844/g1_4d_mlp/data/labels_g1soccer_kick_big_heldout.npz
+5_mlp_train/mlp6d_taps_aug8_features/X_test.npy	1189175128					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/X_test.npy
+5_mlp_train/mlp6d_taps_aug8_features/X_train.npy	8779262128					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/X_train.npy
+5_mlp_train/mlp6d_taps_aug8_features/X_val.npy	1225597128					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/X_val.npy
+5_mlp_train/mlp6d_taps_aug8_features/Y_test.npy	856206128					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/Y_test.npy
+5_mlp_train/mlp6d_taps_aug8_features/Y_train.npy	6321068768					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/Y_train.npy
+5_mlp_train/mlp6d_taps_aug8_features/Y_val.npy	882429968					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/Y_val.npy
+5_mlp_train/mlp6d_taps_aug8_features/feat_cfg.json	1027					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/feat_cfg.json
+5_mlp_train/mlp6d_taps_aug8_features/meta_test.npz	13082133					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/meta_test.npz
+5_mlp_train/mlp6d_taps_aug8_features/meta_train.npz	96573090					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/meta_train.npz
+5_mlp_train/mlp6d_taps_aug8_features/meta_val.npz	13482775					~/g1_diffusion/data/mlp_sets/mlp6d_taps_aug8/meta_val.npz
+5_mlp_train/mlp_taps.npz	557588401	2440		14.5		~/g1_diffusion/data/mlp_taps.npz
+9_not_for_14d/a_14d_kicks_only/multistage_v4_kickonly.npz	1153952744	7090		17.7		~/g1_diffusion/data/multistage_v4_kickonly.npz
+9_not_for_14d/a_14d_kicks_only/multistage_v4_kickonly.planner.npz	10908010	7090		17.7		~/g1_diffusion/data/multistage_v4_kickonly.planner.npz
+9_not_for_14d/b_4d_kick_model_uncleaned/g1soccer_kicks_joined.npz	1182204384	7994		19.9		~/g1_diffusion/data/g1soccer_kicks_joined.npz
+9_not_for_14d/c_v5_more_data/multistage_v5.npz	7653479926	34373		170.7		~/g1_diffusion/data/multistage_v5.npz
+9_not_for_14d/c_v5_more_data/multistage_v5.planner.npz	37470160	34373		170.7		~/g1_diffusion/data/multistage_v5.planner.npz
+9_not_for_14d/c_v5_more_data/sources/bump5_0.npz	470168984	6000	2151	38.0	6000	~/g1_diffusion/data/dribble_kick/bump5_0.npz
+9_not_for_14d/c_v5_more_data/sources/bump5_1.npz	465364658	6000	2026	37.8	6000	~/g1_diffusion/data/dribble_kick/bump5_1.npz
+9_not_for_14d/c_v5_more_data/sources/bump5_2.npz	466973150	6000	2082	37.7	6000	~/g1_diffusion/data/dribble_kick/bump5_2.npz
+9_not_for_14d/c_v5_more_data/sources/dk5_0.npz	471357500	6000	2135	38.1	6000	~/g1_diffusion/data/dribble_kick/dk5_0.npz
+9_not_for_14d/c_v5_more_data/sources/dk5_1.npz	465162410	6000	2154	37.7	6000	~/g1_diffusion/data/dribble_kick/dk5_1.npz
+9_not_for_14d/c_v5_more_data/sources/dk5_2.npz	467366975	6000	2066	37.8	6000	~/g1_diffusion/data/dribble_kick/dk5_2.npz

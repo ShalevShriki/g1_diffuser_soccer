@@ -1,0 +1,14 @@
+# The data itself is on the cluster (~/g1_diffusion/data_clean) and on Google Drive, not in git: README section 0.
+# git keeps only the docs, the file lists and the scripts of this folder (and empty .gitkeep files for the layout).
+*
+!*/
+*.parts/
+!.gitignore
+!.gitkeep
+!/README.md
+!/MANIFEST.tsv
+!/LINKS.tsv
+!/MD5SUMS
+!/MD5SUMS.old_ckpt
+!/TARS.md5
+!/*.sh
