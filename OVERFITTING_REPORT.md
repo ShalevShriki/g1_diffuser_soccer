@@ -248,3 +248,10 @@ With two tries the largest remaining failures are falls (40 and 51 of 384) and k
 | Weak taps | `python g1_4d/weak_taps.py` |
 | Mixed plans | `python g1_4d/swap_test.py`, then `python g1_4d/tap_test.py sim` |
 | Figures (PNG and PDF) | `python g1_4d/fig_overfit.py` → `runs/figures/overfit/` |
+
+## 11. Update 2026-12-16: the same recipe trained twice
+
+A second training of the old 14D recipe (`diffusion14d_v4_rep2`, label 60000 = 80k steps; it stopped at 135k when the project disk filled up),
+384 layouts (seeds 78, 79, 83, 84), one kick: 198 good (52%) against 228 (59%) for the first training, −7.8 points [−14.8, −0.5]; strict kicks 223 against 250.
+So two trainings of one recipe differ by about 8 points. The gaps of trainings B and C to the old model (−5) are within that; those of A and D at 80k (−18, −17) are not.
+"The old 14D at 80k is the best" holds for that checkpoint, not for the recipe.
