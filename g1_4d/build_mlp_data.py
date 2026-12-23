@@ -203,13 +203,16 @@ def main():
                     help="cut train/val episodes this many seconds after the kick (0 = keep whole)")
     ap.add_argument("--kick-marker", action="store_true",
                     help="extra input: one-hot window row of the kick (features.kick_step on the 4D ball)")
-    ap.add_argument("--marker-at", choices=("kick_step", "touch"), default="kick_step",
+    ap.add_argument("--plan-dim", type=int, choices=(4, 6), default=4,
+                    help="6 = the plan also has the pelvis heading (cos, sin); the rollout takes it from the plan")
+    ap.add_argument("--marker-at", choices=("kick_step", "touch", "touches"), default="kick_step",
                     help="the step the kick marker marks (touch = ball moved 5 cm, as the contact rule)")
     ap.add_argument("--extra-npz", nargs="*", default=[],
                     help="generated files (gen_kicks.py); HF test-split clips in them go to test, never train")
     args = ap.parse_args()
     cfg = FeatCfg(past=args.past, future=args.future, k_out=args.k_out, use_foot=args.use_foot,
-                  kick_marker=args.kick_marker, marker_at=args.marker_at)
+                  kick_marker=args.kick_marker, marker_at=args.marker_at,
+                  plan_dim=args.plan_dim)
     offsets = [int(o) for o in args.offsets.split(",")]
     files = [(args.train_npz, None)] + [(p, None) for p in args.extra_npz] + [(args.heldout_npz, "test")]
     build(files, cfg, offsets, args.val_frac, args.out, train_frac=args.train_frac, foot_mode=args.foot_mode,

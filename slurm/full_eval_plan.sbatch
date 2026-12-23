@@ -19,7 +19,7 @@ D=runs/full_eval
 TAG=${TAG:-run}
 for CM in ${CMS:-plan mlp}; do
   python g1_4d/full_eval.py plan --problems $D/problems.npz --planner 4d --run-dir $R4 --epoch ${EPOCH4D:-latest} \
-      --weights ${W4D:-auto} --mlp ${MLP:-runs/mlp_gen_right/mlp.npz} --contact-mode $CM --out $D/plans_4d_${CM}_$TAG.npz \
+      --weights ${W4D:-auto} --mlp ${MLP:-runs/mlp_gen_right/mlp.npz} --contact-mode $CM --pin-reach ${PIN_REACH:-0} --out $D/plans_4d_${CM}_$TAG.npz \
       2>&1 | grep "full_eval\|Error\|Traceback\|G1Planner"
 done
 if [ "${SKIP53:-0}" != "1" ]; then

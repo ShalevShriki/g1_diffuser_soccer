@@ -88,6 +88,8 @@ def main():
                     help="augment: std (m) of a per-sample shift of all planned ball rows in the 4D window")
     ap.add_argument("--win-pelvis-jitter", type=float, default=0.0,
                     help="augment: std (m) of per-row noise on the planned pelvis rows in the 4D window")
+    ap.add_argument("--kick-frac", type=float, default=0.0,
+                    help="share of every batch drawn from samples with the kick 0.5 s ago .. 1 s ahead (needs --kick-marker data)")
     ap.add_argument("--contact-w", type=float, default=0.2)
     ap.add_argument("--contact-pos-w", type=float, default=10.0)
     ap.add_argument("--eval-every", type=int, default=2000)
@@ -129,9 +131,19 @@ def main():
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=args.steps, pct_start=0.05)
     nstd = proprio_noise_std(dev, args.noise)
     n_win = int(fc["feat"]["past"]) + 1 + int(fc["feat"]["future"])
+    pdim = int(fc["feat"].get("plan_dim", 4))
     pos_w = torch.tensor(args.contact_pos_w, device=dev)
     n_params = sum(p.numel() for p in model.parameters())
     print(f"[train] model {n_params / 1e6:.2f}M params, in {Xtr.shape[1]} out {Ytr.shape[1]}", flush=True)
+
+    kick_idx = None
+    if args.kick_frac > 0:
+        assert fc["feat"].get("kick_marker"), "--kick-frac finds the kick samples by the marker input"
+        m0 = 2 * PROPRIO_DIM + pdim * n_win
+        past = int(fc["feat"]["past"])
+        kick_idx = torch.nonzero(Xtr[:, m0:m0 + past + 11].sum(1) > 0.5)[:, 0]
+        print(f"[train] kick samples {len(kick_idx)} = {len(kick_idx) / len(Xtr):.1%} of the data, "
+              f"{args.kick_frac:.0%} of every batch", flush=True)
 
     best, log = float("inf"), open(os.path.join(args.out, "log.jsonl"), "w")
     meta = dict(feat=fc["feat"], args=vars(args), data=os.path.abspath(args.data))
@@ -143,6 +155,9 @@ def main():
         log.write(json.dumps(row) + "\n")
     for step in range(1, args.steps + 1):
         idx = torch.randint(0, len(Xtr), (args.batch,), device=dev)
+        if kick_idx is not None:
+            nk = int(round(args.kick_frac * args.batch))
+            idx[:nk] = kick_idx[torch.randint(0, len(kick_idx), (nk,), device=dev)]
         x, y = Xtr[idx], Ytr[idx]
         if args.noise > 0:
             x = x.clone()
@@ -152,7 +167,7 @@ def main():
             # a planner is only roughly right: shift the whole planned ball by a few cm and jitter the
             # planned pelvis rows, so the swing cannot hinge on the exact CFgen stance (PROGRESS.md)
             x = x.clone()
-            w = x[:, 2 * PROPRIO_DIM:2 * PROPRIO_DIM + 4 * n_win].view(len(x), n_win, 4)
+            w = x[:, 2 * PROPRIO_DIM:2 * PROPRIO_DIM + pdim * n_win].view(len(x), n_win, pdim)
             w[:, :, 2:4] += torch.randn(len(x), 1, 2, device=dev) * args.win_ball_shift
             w[:, :, 0:2] += torch.randn(len(x), n_win, 2, device=dev) * args.win_pelvis_jitter
         p = model(x)

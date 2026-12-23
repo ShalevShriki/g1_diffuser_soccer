@@ -103,7 +103,8 @@ def cmd_plan(a):
     if a.planner == "4d":
         from g1_4d.planner4d_server import Planner4D
         planner = Planner4D(a.run_dir, a.mlp, epoch=a.epoch, n_samples=a.n_samples, weights=a.weights,
-                            contact_mode=a.contact_mode, pin_ball=not a.no_pin_ball)
+                            contact_mode=a.contact_mode, pin_ball=not a.no_pin_ball, pin_reach=a.pin_reach,
+                            pick_consistent=a.pick_consistent)
     else:
         from g1_planner_server import G1Planner
         planner = G1Planner(a.run_dir, a.epoch, False, a.n_samples, 30, 0, 4, weights=a.weights)
@@ -127,7 +128,8 @@ def cmd_plan(a):
              error=np.array(errs), plan_time=np.array(times),
              meta=np.array(json.dumps(dict(planner=a.planner, run_dir=a.run_dir, epoch=str(planner.epoch),
                                            mlp=a.mlp, contact_mode=a.contact_mode, weights=a.weights,
-                                           pin_ball=not a.no_pin_ball))))
+                                           pin_ball=not a.no_pin_ball, pin_reach=a.pin_reach,
+                                           pick_consistent=a.pick_consistent, n_samples=a.n_samples))))
     print(f"[full_eval] {sum(1 for e in errs if not e)}/{len(errs)} plans -> {a.out}")
 
 
@@ -141,6 +143,7 @@ def cmd_reexpand(a):
     plans = []
     for i in range(len(P["seed"])):
         z4 = np.asarray(Z["plan4d"][i], np.float32)
+        z4 = z4[:, :E.cfg.plan_dim] if len(z4) else z4      # an 8D plan (+ ball vxy) feeds a 6D MLP
         plans.append(E.expand(z4, P["start"][i]).astype(np.float32) if len(z4) else np.zeros((0, 53), np.float32))
     meta = json.loads(str(Z["meta"])) if "meta" in Z else {}
     meta.update(mlp=a.mlp, contact_mode=a.contact_mode, reexpanded_from=a.plans)
@@ -158,7 +161,9 @@ def _sim(job):
 def cmd_sim(a):
     from g1_4d.sim_compare import summarize
     from g1_4d.state4d import PLAN_HZ
-    P = np.load(a.problems)
+    P = dict(np.load(a.problems))
+    if a.jitter_mm > 0:                       # the simulator is deterministic on one machine: a true repeat needs this
+        P["ball"] = P["ball"] + np.random.default_rng(a.jitter_seed).normal(0, a.jitter_mm / 1000, P["ball"].shape)
     jobs = []
     for i, seed in enumerate(P["seed"]):
         common = dict(BASE, ep_id=i, seed=int(seed), ball=P["ball"][i].astype(np.float64),
@@ -207,6 +212,10 @@ def main():
     p.add_argument("--mlp", default="")
     p.add_argument("--contact-mode", default="mlp", choices=("mlp", "plan"))
     p.add_argument("--no-pin-ball", action="store_true", help="4D: let the planned still ball drift (old behaviour)")
+    p.add_argument("--pin-reach", type=float, default=0.0,
+                   help="4D: also hold the still ball until the planned pelvis is within this many m of it")
+    p.add_argument("--pick-consistent", action="store_true",
+                   help="4D: penalise candidates whose ball leaves before the robot reaches it")
     p.add_argument("--n-samples", type=int, default=8)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out", required=True)
@@ -219,6 +228,8 @@ def main():
     p = sub.add_parser("sim")
     p.add_argument("--problems", required=True)
     p.add_argument("--plans", nargs="+", required=True, help="name=plans.npz")
+    p.add_argument("--jitter-mm", type=float, default=0.0, help="random shift of every start ball (std, mm), for repeats")
+    p.add_argument("--jitter-seed", type=int, default=0)
     p.add_argument("--workers", type=int, default=30)
     p.add_argument("--out", required=True)
     a = ap.parse_args()

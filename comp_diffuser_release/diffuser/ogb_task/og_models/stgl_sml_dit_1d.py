@@ -108,7 +108,9 @@ class DiT1D_TjTi_Stgl_Cond_V1(nn.Module):
 
         self.blocks = nn.ModuleList([
             DiTBlock(hidden_size, num_heads, mlp_ratio=mlp_ratio, 
-                     cond_dim=tot_cond_dim) for _ in range(depth)
+                     cond_dim=tot_cond_dim,
+                     **({'proj_drop': network_config['dropout']} if network_config.get('dropout') else {}))
+            for _ in range(depth)
         ])
         
         # pdb.set_trace()

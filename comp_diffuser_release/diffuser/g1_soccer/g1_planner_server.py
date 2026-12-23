@@ -164,7 +164,9 @@ class G1Planner:
         self.dfu = dfu
         self.n_samples = int(n_samples)
         self.device = device
-        self.template = TerminalTemplate(self.dataset.dataset_config['data_path'])
+        from diffuser.datasets.ogb_dset.g1_soccer_dset import planner_file
+        data_file = planner_file(self.dataset.dataset_config['data_path'])
+        self.template = TerminalTemplate(data_file)
         self.default_n_comp = int(n_comp)
         # Ball pinning: a ball lying still does not move until it is kicked, so during
         # sampling the plan's ball channels are held at the real ball for every step before the
@@ -177,7 +179,7 @@ class G1Planner:
         dfu.ddim_p_sample = lambda *a, **k: self._apply_pin(orig_ddim(*a, **k))
         dfu.p_sample = lambda *a, **k: self._apply_pin(orig_p(*a, **k))
         self.obs_dim = int(dfu.observation_dim)
-        raw = np.load(self.dataset.dataset_config['data_path'])
+        raw = np.load(data_file)
         fs = int(self.dataset.dataset_config.get('frame_skip', raw['frame_skip']))
         self.plan_hz = float(raw['control_hz']) / fs
         self.max_comp = int(max_comp)

@@ -101,7 +101,8 @@ class DiTBlock(nn.Module):
         self.norm2 = nn.LayerNorm(hidden_size, elementwise_affine=False, eps=1e-6)
         mlp_hidden_dim = int(hidden_size * mlp_ratio)
         approx_gelu = lambda: nn.GELU(approximate="tanh")
-        self.mlp = Mlp(in_features=hidden_size, hidden_features=mlp_hidden_dim, act_layer=approx_gelu, drop=0)
+        self.mlp = Mlp(in_features=hidden_size, hidden_features=mlp_hidden_dim, act_layer=approx_gelu,
+                       drop=block_kwargs.get('proj_drop', 0.))     ## g1_4d: dropout (0 = the original network)
         cond_dim = hidden_size if cond_dim is None else cond_dim
         # pdb.set_trace()
         self.adaLN_modulation = nn.Sequential(

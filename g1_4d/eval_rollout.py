@@ -45,7 +45,7 @@ def reach(x_ankles_src, x_ball_src, k0, foot):
 
 def eval_episode(exp, x, use_foot):
     k0, foot = first_hit(x)
-    pred, probs = exp.expand(x[:, IDX_4D], x[0], foot=foot if use_foot else -1, return_probs=True)
+    pred, probs = exp.expand(x[:, list(exp.cfg_plan_cols)], x[0], foot=foot if use_foot else -1, return_probs=True)
     pk, pfoot = first_hit(pred)
     herr = np.degrees(np.abs(wrap(yaw_of(pred) - yaw_of(x))))
     return dict(

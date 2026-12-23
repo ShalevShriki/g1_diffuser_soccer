@@ -157,7 +157,7 @@ def main():
         common["max_seconds"] = max(25.0, len(pr["x50"]) / 50.0 + 5.0)
         jobs.append(dict(common, plan=full, key=("B", pr["name"])))
         for name, ex in exps.items():
-            plan = ex.expand(full[:, IDX_4D], full[0], foot=1 if ex.cfg.use_foot else -1)
+            plan = ex.expand(full[:, list(ex.cfg_plan_cols)], full[0], foot=1 if ex.cfg.use_foot else -1)
             jobs.append(dict(common, plan=plan, key=(name, pr["name"])))
     print(f"[compare] {len(jobs)} simulator runs", flush=True)
     with ctx.Pool(args.workers) as pool:

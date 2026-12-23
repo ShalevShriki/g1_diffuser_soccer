@@ -12,3 +12,6 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# Slurm job logs (the 5 logs committed on 2026-12-11 stay tracked)
+/slurm/logs/

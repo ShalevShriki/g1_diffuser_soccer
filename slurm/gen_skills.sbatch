@@ -9,6 +9,7 @@
 # Skill data for a multi-skill planner (CFgen blocks tracked by CF-Track in MuJoCo).
 #   KIND=walk    N=4000 SEED=31 SHARD="0 2" OUT=walk/walk_0.npz sbatch slurm/gen_skills.sbatch
 #   KIND=dribble N=2000 SEED=21 SHARD="0 1" ARGS="--n-taps-range 4 10 --turn-prob 0.3 --fast" OUT=dribble/dribble_v2_fast.npz sbatch ...
+#   KIND=dribble_kick N=6000 SEED=41 SHARD="0 1" WORKERS=20 ARGS="--thr 2 3 4" OUT=dribble_kick/dk_thr234.npz sbatch ...
 set -e
 source /home/projects/crml-prj10844/miniforge3/etc/profile.d/conda.sh
 conda activate omnicontact

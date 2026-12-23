@@ -100,12 +100,20 @@ base = {
             tr_ovlp_prob=0.5,
             tr_no_ovlp_none=False,
             ddim_steps=30,
+            # G1SOCCER_DIMW = loss weight per plan dim; G1SOCCER_DIMDROP = prob of hiding dims 4+ in a sample
+            **(dict(dim_loss_w=[float(w) for w in os.environ['G1SOCCER_DIMW'].split(',')])
+               if os.environ.get('G1SOCCER_DIMW') else {}),
+            **(dict(dim_drop_prob=float(os.environ['G1SOCCER_DIMDROP']), dim_drop_dims=list(range(4, obs_dim)))
+               if os.environ.get('G1SOCCER_DIMDROP') else {}),
         ),
 
         'trainer_cls': 'ogb_task.ogb_maze_v1.OgB_Stgl_Sml_Trainer_v1',
         'step_start_ema': 0,
         'update_ema_every': 1,
-        'trainer_dict': dict(optim_type='adamw', weight_decay=0),
+        # G1SOCCER_RESUME = checkpoint to continue from (model + ema + step; the optimizer state is not saved)
+        'trainer_dict': dict(optim_type='adamw', weight_decay=0,
+                             **(dict(do_train_resume=True, path_resume=os.environ['G1SOCCER_RESUME'])
+                                if os.environ.get('G1SOCCER_RESUME') else {})),
 
         'renderer': 'guides.g1_soccer_render.G1SoccerRenderer_Stub',
 

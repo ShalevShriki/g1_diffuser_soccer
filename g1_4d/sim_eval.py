@@ -77,7 +77,7 @@ def main():
         common = dict(base, ep_id=r["ep_id"], seed=r["seed"], ball=r["ball_xy"], goal=r["goal"][:2],
                       dfu_mode="direct", plan_hz=PLAN_HZ)
         jobs_b.append(dict(common, plan=full))
-        mlp_plan = exp.expand(full[:, IDX_4D], full[0], foot=1 if exp.cfg.use_foot else -1)  # CFgen kicks: right foot
+        mlp_plan = exp.expand(full[:, list(exp.cfg_plan_cols)], full[0], foot=1 if exp.cfg.use_foot else -1)  # CFgen kicks: right foot
         plans[r["ep_id"]] = mlp_plan
         jobs_c.append(dict(common, plan=mlp_plan))
     with ctx.Pool(args.workers) as pool:

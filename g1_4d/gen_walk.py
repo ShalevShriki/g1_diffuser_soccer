@@ -275,8 +275,8 @@ def main():
     if a.shard:
         jobs = jobs[a.shard[0]::a.shard[1]]
     t0 = time.time()
-    with mp.get_context("spawn").Pool(a.workers) as pool:
-        res = pool.map(_safe, jobs, chunksize=1)
+    from g1_4d.pool_batches import run_batched          # crash-safe, resumable (see pool_batches.py)
+    res = run_batched(_safe, jobs, out + ".parts", a.workers)
     for r in res:
         if "error" in r:
             print(f"[walk] ep {r['ep_id']} ERROR\n{r['error']}")

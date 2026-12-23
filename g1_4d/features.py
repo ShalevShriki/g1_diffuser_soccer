@@ -8,6 +8,8 @@ Per 10 Hz step t of a sequence x (T, 53):
     proprio(x[t-1])          34   gives joint velocities
     4D window, egocentric    4*(P+1+F)   pelvis xy and ball xy at t-P .. t+F,
                                          frame: origin = pelvis xy at t, x axis = heading at t
+                             (6D plans, plan_dim=6: + planned heading cos/sin of each row, relative to the
+                              heading at t -> 6*(P+1+F); the rollout then takes its heading from the plan)
     [kick marker]            P+1+F  optional: 1 at the window row that is the plan's kick step
                                     (kick_step on the 4D ball, the same rule in training and inference)
     [foot one-hot]           2    optional: which foot kicks (left, right)
@@ -34,7 +36,9 @@ class FeatCfg:
     use_foot: bool = False
     front_pad: int = 10    # standing frames padded before each sequence
     kick_marker: bool = False  # add a one-hot "kick happens at this window row" input (P+1+F dims)
-    marker_at: str = "kick_step"  # which step the marker marks: "kick_step" or "touch" (ball moved 5 cm)
+    # which step the marker marks: "kick_step", "touch" (ball moved 5 cm) or "touches" (every touch: dribble -> kick)
+    marker_at: str = "kick_step"
+    plan_dim: int = 4      # 4 = pelvis xy + ball xy; 6 = + pelvis heading cos, sin (53D columns 3, 4)
 
     def to_dict(self):
         return asdict(self)
@@ -45,7 +49,8 @@ class FeatCfg:
 
     @property
     def in_dim(self):
-        return 2 * PROPRIO_DIM + 4 * self.win + (self.win if self.kick_marker else 0) + (2 if self.use_foot else 0)
+        return (2 * PROPRIO_DIM + self.plan_dim * self.win + (self.win if self.kick_marker else 0)
+                + (2 if self.use_foot else 0))
 
     @property
     def out_dim(self):
@@ -83,12 +88,47 @@ def touch_step(ball_xy: np.ndarray, pelvis_xy: np.ndarray | None = None, start_m
     return k + int(moved[0]) if len(moved) else k
 
 
+def touch_steps(ball_xy: np.ndarray, pelvis_xy: np.ndarray, hz: float = PLAN_HZ, gain: float = 0.25, near: float = 0.8,
+                gap: int = 6, w: int = 2) -> list[int]:
+    """Every touch of a plan: the ball gains >= gain m/s (mean over w steps after against before) while the pelvis is
+    within near m; one touch (the largest gain) per burst of gap steps. On recorded episodes it finds 96% of the hits
+    (dribbling; 92% in single kicks), 96% of what it finds is one, and it is 0.1 s late (0.06-0.16 s)."""
+    b, p = np.asarray(ball_xy, np.float64), np.asarray(pelvis_xy, np.float64)
+    n, cand = len(b), []
+    for t in range(1, n - 1):
+        t1, t0 = min(n - 1, t + w), max(0, t - w)
+        g = (np.linalg.norm(b[t1] - b[t]) / (t1 - t) - np.linalg.norm(b[t] - b[t0]) / (t - t0)) * hz
+        if g >= gain and np.linalg.norm(p[t] - b[t]) <= near:
+            cand.append((t, g))
+    out, i = [], 0
+    while i < len(cand):
+        j = i
+        while j + 1 < len(cand) and cand[j + 1][0] - cand[i][0] < gap:
+            j += 1
+        out.append(max(cand[i:j + 1], key=lambda c: c[1])[0])
+        i = j + 1
+    return out
+
+
+def marker_steps(cfg: "FeatCfg", ball_xy: np.ndarray, pelvis_xy: np.ndarray) -> list[int]:
+    """Steps the marker marks: all touches, or the single kick step of the older models."""
+    if cfg.marker_at == "touches":
+        return touch_steps(ball_xy, pelvis_xy)
+    k = marker_step(cfg, ball_xy, pelvis_xy)
+    return [k] if k >= 0 else []
+
+
 def marker_step(cfg: "FeatCfg", ball_xy: np.ndarray, pelvis_xy: np.ndarray) -> int:
     return touch_step(ball_xy, pelvis_xy) if cfg.marker_at == "touch" else kick_step(ball_xy, pelvis_xy)
 
 
+def plan_cols(cfg: "FeatCfg") -> tuple:
+    """53D columns that form the plan: IDX_4D, + heading cos/sin for 6D plans."""
+    return tuple(IDX_4D) + ((3, 4) if cfg.plan_dim == 6 else ())
+
+
 def ego_window(z_win: np.ndarray, origin: np.ndarray, yaw: np.ndarray) -> np.ndarray:
-    """z_win (N, W, 4) world -> (N, W*4) egocentric (pelvis xy, ball xy)."""
+    """z_win (N, W, 4|6) world -> (N, W*4|6) egocentric (pelvis xy, ball xy[, heading cos/sin relative to yaw])."""
     z_win = np.asarray(z_win, np.float32)
     c, s = np.cos(yaw).astype(np.float32), np.sin(yaw).astype(np.float32)
     # R(-yaw) applied to row vectors: [x, y] -> [c x + s y, -s x + c y]
@@ -98,6 +138,10 @@ def ego_window(z_win: np.ndarray, origin: np.ndarray, yaw: np.ndarray) -> np.nda
         dy = z_win[..., a + 1] - origin[:, None, 1]
         out[..., a] = c[:, None] * dx + s[:, None] * dy
         out[..., a + 1] = -s[:, None] * dx + c[:, None] * dy
+    if z_win.shape[-1] == 6:                        # planned heading, relative to the heading at t
+        hc, hs = z_win[..., 4], z_win[..., 5]
+        out[..., 4] = hc * c[:, None] + hs * s[:, None]     # cos(h - yaw)
+        out[..., 5] = hs * c[:, None] - hc * s[:, None]     # sin(h - yaw)
     return out.reshape(len(z_win), -1)
 
 
@@ -118,15 +162,14 @@ def sequence_samples(x: np.ndarray, cfg: FeatCfg, foot: int = -1):
     T = len(x)
     t0 = max(1, cfg.past)
     ts = np.arange(t0, cfg.front_pad + T - 1)          # indices into xp, need t+1 inside real data or end pad
-    z = xp[:, IDX_4D]
+    z = xp[:, list(plan_cols(cfg))]
     win_idx = ts[:, None] + np.arange(-cfg.past, cfg.future + 1)[None, :]
     yaw = yaw_of(xp[ts])
     origin = xp[ts][:, :2]
     parts = [proprio_of(xp[ts]), proprio_of(xp[ts - 1]), ego_window(z[win_idx], origin, yaw)]
     if cfg.kick_marker:
-        k = marker_step(cfg, x[:, 11:13], x[:, 0:2])
-        kp = k + cfg.front_pad if k >= 0 else -10 ** 9
-        parts.append((win_idx == kp).astype(np.float32))
+        ks = np.array(marker_steps(cfg, x[:, 11:13], x[:, 0:2]), int) + cfg.front_pad
+        parts.append(np.isin(win_idx, ks).astype(np.float32))
     if cfg.use_foot:
         oh = np.zeros((len(ts), 2), np.float32)
         if foot in (0, 1):
@@ -157,15 +200,17 @@ def _rest_batch(xp, fut_idx, yaw0):
 
 
 def step_input(cur: np.ndarray, prev: np.ndarray, z_world_win: np.ndarray, cfg: FeatCfg, foot: int = -1,
-               kick_row: int = -1):
-    """Single inference input. cur/prev (53,), z_world_win (W, 4); kick_row = window row of the kick (-1 none)."""
+               kick_row=-1):
+    """Single inference input. cur/prev (53,), z_world_win (W, 4); kick_row = window row(s) of the marker (int or list,
+    rows outside the window are ignored)."""
     yaw = np.array([yaw_of(cur)], np.float32)
     parts = [proprio_of(cur)[None], proprio_of(prev)[None],
              ego_window(z_world_win[None], np.asarray(cur[:2], np.float32)[None], yaw)]
     if cfg.kick_marker:
         m = np.zeros((1, cfg.win), np.float32)
-        if 0 <= kick_row < cfg.win:
-            m[0, kick_row] = 1.0
+        for r in np.atleast_1d(kick_row).astype(int):
+            if 0 <= r < cfg.win:
+                m[0, r] = 1.0
         parts.append(m)
     if cfg.use_foot:
         oh = np.zeros((1, 2), np.float32)
@@ -175,4 +220,4 @@ def step_input(cur: np.ndarray, prev: np.ndarray, z_world_win: np.ndarray, cfg: 
     return np.concatenate(parts, axis=1)[0]
 
 
-__all__ = ["FeatCfg", "kick_step", "touch_step", "marker_step", "sequence_samples", "step_input", "pad_sequence", "ego_window", "rot2"]
+__all__ = ["FeatCfg", "plan_cols", "kick_step", "touch_step", "touch_steps", "marker_step", "marker_steps", "sequence_samples", "step_input", "pad_sequence", "ego_window", "rot2"]

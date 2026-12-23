@@ -725,6 +725,15 @@ class Stgl_Sml_GauDiffusion_InvDyn_V1(nn.Module):
 
         assert x_noisy.shape == x_recon.shape
 
+        ## g1_4d: optional loss weight per plan dim (positions are normalised by metres, heading by 1,
+        ## so unweighted the heading takes ~90% of the loss), and no loss on dims dropped for a sample
+        if self.diff_config.get('dim_loss_w', None) is not None:
+            dim_w = torch.tensor(self.diff_config['dim_loss_w'], dtype=x_start.dtype, device=x_start.device)
+            assert len(dim_w) == x_start.shape[2]
+            batch_loss_w = batch_loss_w * dim_w[None, None, :]
+        if getattr(self, '_dim_drop_mask', None) is not None:
+            batch_loss_w = batch_loss_w * (~self._dim_drop_mask)[:, None, :].to(x_start.dtype)
+
         if self.predict_epsilon:
             loss, info = self.loss_fn(x_recon, noise, ext_loss_w=batch_loss_w)
         else:
@@ -897,6 +906,15 @@ class Stgl_Sml_GauDiffusion_InvDyn_V1(nn.Module):
             # pdb.set_trace() ## TODO: Oct 10 1:52am, check everything around...
             x_noisy, tj_cond = self.create_train_tj_cond(x_clean, x_noisy, 
                                     t_1d[:, 0], t_1d[:,0].clone(), cond_st_gl, is_rand=True)
+            ## g1_4d: hide a group of plan dims (e.g. heading) in a random share of the samples, so the
+            ## other dims cannot depend on its exact combination with them
+            self._dim_drop_mask = None
+            if self.diff_config.get('dim_drop_prob', 0.) > 0:
+                hit = torch.rand(batch_size, device=x_clean.device) < self.diff_config['dim_drop_prob']
+                grp = torch.zeros(x_clean.shape[2], dtype=torch.bool, device=x_clean.device)
+                grp[list(self.diff_config['dim_drop_dims'])] = True
+                self._dim_drop_mask = hit[:, None] & grp[None, :]
+                x_noisy = torch.where(self._dim_drop_mask[:, None, :], torch.zeros_like(x_noisy), x_noisy)
             # pdb.set_trace()
 
         else:

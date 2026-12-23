@@ -28,7 +28,7 @@ import os
 
 import numpy as np
 
-from g1_4d.features import FeatCfg, kick_step, marker_step, step_input, touch_step  # kick_step re-exported
+from g1_4d.features import FeatCfg, kick_step, marker_step, marker_steps, plan_cols, step_input, touch_step, touch_steps  # noqa: F401
 from g1_4d.mlp_model import NumpyMLP
 from g1_4d.state4d import (BALL_POS, BALL_VEL, BASE_RP, DOF, FULL_DIM, IDX_4D, LANKLE, LFOOT_CONTACT,
                            PELVIS_XY, PELVIS_Z, PLAN_HZ, R_CONTACT, R_DOF, R_DYAW, R_PZ, R_RP, RANKLE,
@@ -76,6 +76,7 @@ class Expander:
         self.contact_mode = contact_mode
         self.net = NumpyMLP(npz_path)
         self.cfg = FeatCfg(**self.net.meta["feat"])
+        self.cfg_plan_cols = plan_cols(self.cfg)   # 53D columns this MLP's plans have (4D or 6D)
         self.thr = float(contact_thresh)
         self.fk = None
         if fk:
@@ -88,10 +89,17 @@ class Expander:
                foot: int = -1, return_probs: bool = False):
         cfg = self.cfg
         z = np.asarray(plan4d, np.float32)
+        assert z.shape[1] == cfg.plan_dim, f"plan has {z.shape[1]} columns, this MLP takes {cfg.plan_dim}D plans"
         H = len(z)
+        heading_from_plan = cfg.plan_dim == 6
+        if heading_from_plan:                     # unit-normalise the planned heading (diffusion output)
+            z = z.copy()
+            z[:, 4:6] /= np.maximum(np.linalg.norm(z[:, 4:6], axis=1, keepdims=True), 1e-6)
         s0 = np.asarray(start53, np.float32).copy()
         s0[PELVIS_XY] = z[0, 0:2]                 # the plan's first row is the start
         s0[BALL_POS.start:BALL_POS.start + 2] = z[0, 2:4]
+        if heading_from_plan:
+            s0[3:5] = z[0, 4:6]
         prev = s0.copy() if prev53 is None else np.asarray(prev53, np.float32)
         # pad the 4D plan like training: front with the first row, end with the last row
         zp = np.concatenate([np.repeat(z[:1], cfg.past, 0), z, np.repeat(z[-1:], cfg.future + 1, 0)])
@@ -100,18 +108,21 @@ class Expander:
         out[0] = s0
         probs[0] = s0[[LFOOT_CONTACT, RFOOT_CONTACT]]
         cur = s0
-        k_kick = marker_step(cfg, z[:, 2:4], z[:, 0:2]) if cfg.kick_marker else -1
+        marks = np.array(marker_steps(cfg, z[:, 2:4], z[:, 0:2]) if cfg.kick_marker else [], int)
         for t in range(H - 1):
             win = zp[t:t + cfg.win]               # rows t-P .. t+F
             x = step_input(cur, prev, win, cfg, foot,
-                           kick_row=(k_kick - (t - cfg.past)) if k_kick >= 0 else -1)
+                           kick_row=marks - (t - cfg.past))
             y = self.net(x[None])[0].reshape(cfg.k_out, REST_DIM)[0]
             nxt = np.zeros(FULL_DIM, np.float32)
             nxt[PELVIS_XY] = z[t + 1, 0:2]
             nxt[BALL_POS.start:BALL_POS.start + 2] = z[t + 1, 2:4]
             nxt[BALL_POS.start + 2] = s0[BALL_POS.start + 2]
-            yaw = float(yaw_of(cur)) + float(np.arctan2(y[R_DYAW.start + 1], y[R_DYAW.start]))
-            nxt[3], nxt[4] = np.cos(yaw), np.sin(yaw)
+            if heading_from_plan:                 # 6D: the plan says where the robot faces
+                nxt[3], nxt[4] = z[t + 1, 4], z[t + 1, 5]
+            else:                                 # 4D: integrate the MLP's own heading change
+                yaw = float(yaw_of(cur)) + float(np.arctan2(y[R_DYAW.start + 1], y[R_DYAW.start]))
+                nxt[3], nxt[4] = np.cos(yaw), np.sin(yaw)
             nxt[PELVIS_Z] = y[R_PZ]
             nxt[BASE_RP] = y[R_RP]
             nxt[DOF] = y[R_DOF]
@@ -130,7 +141,7 @@ class Expander:
             out[:, LANKLE], out[:, RANKLE] = la, ra
         out[:, 18:22] = 0.0                       # ankle velocities: unused by DFgen_direct
         if self.contact_mode == "plan":
-            pc = plan_contacts(out)
+            pc = plan_contacts_all(out) if cfg.marker_at == "touches" else plan_contacts(out)
             if pc.any():                          # the planned ball shows a kick: touch there
                 out[:, [LFOOT_CONTACT, RFOOT_CONTACT]] = pc
             # else (soft push, ball barely moves in the plan): keep the MLP's own flags
@@ -155,6 +166,20 @@ def plan_contacts(full: np.ndarray, steps: int = 3, start_move: float = 0.05) ->
     dl = np.linalg.norm(full[w, LANKLE] - ball, axis=1).min()
     dr = np.linalg.norm(full[w, RANKLE] - ball, axis=1).min()
     c[m:m + steps, 0 if dl < dr else 1] = 1.0
+    return c
+
+
+def plan_contacts_all(full: np.ndarray, steps: int = 3) -> np.ndarray:
+    """plan_contacts for plans with several touches: at every touch_steps step, the foot whose ankle comes closest to
+    the ball from 0.5 s before to 0.3 s after."""
+    c = np.zeros((len(full), 2), np.float32)
+    for m in touch_steps(full[:, BALL_POS.start:BALL_POS.start + 2], full[:, PELVIS_XY]):
+        k = max(0, m - 5)
+        ball = full[max(0, m - 1), BALL_POS.start:BALL_POS.start + 3]
+        w = slice(k, min(len(full), m + 4))
+        dl = np.linalg.norm(full[w, LANKLE] - ball, axis=1).min()
+        dr = np.linalg.norm(full[w, RANKLE] - ball, axis=1).min()
+        c[m:m + steps, 0 if dl < dr else 1] = 1.0
     return c
 
 

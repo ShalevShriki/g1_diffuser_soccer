@@ -17,7 +17,14 @@ Config keys (`dataset_config`):
     drop_untouched   bool, default False. Skip episodes where the ball was never touched.
     obs_select_dim   tuple, default all 22 dims.
     contact_dims     tuple, default (16, 17). Normalised with the fixed range [0, 1].
+    fixed_range      dict {plan dim: (lo, hi)}, default none. Normaliser range given instead of taken from
+                     the data (needed when windows are rotated during training, see g1_soccer/ms_train_tools.py).
+    n_act            int, default all. Keep only the first n_act action columns (not planned; saves memory).
+
+Environment G1SOCCER_NORM_ONLY=1 (planners): only the normaliser is built, from the same min / max, without the
+windows; loads in seconds instead of minutes.
 """
+import os
 from types import SimpleNamespace
 
 import numpy as np
@@ -29,6 +36,32 @@ from diffuser.datasets.comp.comp_dataset_v1 import Batch_v1
 from diffuser.datasets.normalization import DatasetNormalizer
 
 MIN_RANGE = 1e-2  # widen degenerate normaliser ranges (constant dims) to avoid division by zero
+
+
+def planner_file(path):
+    """Small copy of a training file for planning: 4 rows per episode (first state, minimum, maximum, last state) instead of
+    all of them, everything else unchanged; ep_length_true = the real lengths. Written next to the file on first use
+    (<file>.planner.npz) and rewritten when the training file is newer. Same normaliser and end-state templates."""
+    path = os.path.expanduser(str(path))
+    slim = path[:-4] + '.planner.npz'
+    if not os.path.exists(slim) or os.path.getmtime(slim) < os.path.getmtime(path):
+        with np.load(path, allow_pickle=False) as d:
+            z, n_ep = {}, len(d['ep_length'])
+            for k in d.files:
+                if k not in ('observations', 'actions'):                # reading a key unpacks it: touch the big ones once
+                    v = d[k]
+                    if v.ndim == 0 or len(v) == n_ep:
+                        z[k] = v
+            L = d['ep_length'].astype(np.int64)
+            st = np.r_[0, np.cumsum(L)[:-1]]
+            for k in ('observations', 'actions'):
+                v = d[k]
+                z[k] = np.stack([v[st], np.minimum.reduceat(v, st), np.maximum.reduceat(v, st), v[st + L - 1]], 1).reshape(-1, v.shape[1])
+            z['ep_length'], z['ep_length_true'] = np.full(len(L), 4), L
+        tmp = f'{slim}.{os.uname().nodename}.{os.getpid()}.npz'
+        np.savez(tmp, **z)
+        os.replace(tmp, slim)
+    return slim
 
 
 class G1Soccer_SeqDataset_V1(torch.utils.data.Dataset):
@@ -45,9 +78,10 @@ class G1Soccer_SeqDataset_V1(torch.utils.data.Dataset):
         self.use_padding = use_padding
 
         data_path = dset_h5path or dataset_config['data_path']
-        raw = np.load(data_path, allow_pickle=False)
+        norm_only = os.environ.get('G1SOCCER_NORM_ONLY') == '1'
+        raw = np.load(planner_file(data_path) if norm_only else data_path, allow_pickle=False)
         obs_all = raw['observations'].astype(np.float32)
-        act_all = raw['actions'].astype(np.float32)
+        act_all = raw['actions'][:, :dataset_config.get('n_act')].astype(np.float32)
         lengths = raw['ep_length'].astype(np.int64)
         frame_skip = int(dataset_config.get('frame_skip', raw['frame_skip']))
         offsets = range(frame_skip) if dataset_config.get('use_all_offsets', True) else [0]
@@ -63,7 +97,12 @@ class G1Soccer_SeqDataset_V1(torch.utils.data.Dataset):
 
         starts = np.concatenate([[0], np.cumsum(lengths)[:-1]])
         paths = []
-        for ep in np.where(keep)[0]:
+        if norm_only:
+            frames = np.repeat(keep, lengths)
+            ends = [np.stack([v[frames].min(0), v[frames].max(0)]) for v in (obs_all[:, sel], act_all)]
+            paths.append({k: np.concatenate([np.repeat(v[:1], horizon, axis=0), v[1:]])
+                          for k, v in zip(('observations', 'actions'), ends)})
+        for ep in np.where(keep)[0] if not norm_only else ():
             o = obs_all[starts[ep]:starts[ep] + lengths[ep], sel]
             a = act_all[starts[ep]:starts[ep] + lengths[ep]]
             for off in offsets:
@@ -110,6 +149,8 @@ class G1Soccer_SeqDataset_V1(torch.utils.data.Dataset):
                 for i in contact_dims:
                     if i < len(mins):
                         mins[i], maxs[i] = 0.0, 1.0
+                for i, (lo, hi) in (self.dataset_config.get('fixed_range') or {}).items():
+                    mins[i], maxs[i] = lo, hi
             rng = maxs - mins
             small = rng < MIN_RANGE
             mid = 0.5 * (maxs + mins)

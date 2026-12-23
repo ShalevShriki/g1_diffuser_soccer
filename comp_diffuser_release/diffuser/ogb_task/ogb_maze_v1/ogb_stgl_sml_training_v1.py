@@ -73,6 +73,7 @@ class OgB_Stgl_Sml_Trainer_v1(object):
         # pdb.set_trace()
 
         self.logdir = results_folder
+        self.setup_options(trainer_dict, train_lr)
 
         self.n_reference = n_reference
         self.n_samples = n_samples
@@ -80,6 +81,51 @@ class OgB_Stgl_Sml_Trainer_v1(object):
         self.reset_parameters()
         self.step = 0
         self.device = device
+
+    def setup_options(self, td, lr):
+        """g1_4d: options of trainer_dict, all off by default (then the training is the original one).
+        lr_warmup / lr_min / lr_total  linear warm-up, then cosine decay from train_lr to lr_min at step lr_total
+        grad_clip                      largest gradient norm
+        se2_aug                        dict for ms_train_tools.SE2Augment: windows are moved and turned at random
+        probe                          dict(train, new, cols, n, skip_train, every): loss on fixed windows of training
+                                       and of unseen episodes -> probe.jsonl
+        save_raw                       False: checkpoints hold only the averaged weights (half the size)"""
+        self.lr0, self.lr_min = float(lr), td.get('lr_min')
+        self.lr_warmup, self.lr_total = int(td.get('lr_warmup', 0)), int(td.get('lr_total', 0))
+        self.grad_clip, self.save_raw = td.get('grad_clip'), td.get('save_raw', True)
+        self.grad_norms, self.augment, self.probe, self.probe_every = [], None, None, 0
+        nm = self.dataset.normalizer.normalizers['observations'] if td.get('se2_aug') or td.get('probe') else None
+        if td.get('se2_aug'):
+            from diffuser.g1_soccer.ms_train_tools import SE2Augment
+            self.augment = SE2Augment(nm.mins, nm.maxs, **td['se2_aug'])
+        if td.get('probe'):
+            from diffuser.g1_soccer.ms_train_tools import Probe, SE2Augment, probe_windows
+            p = td['probe']
+            sets = dict(train=probe_windows(p['train'], p['cols'], p['n'], skip=p.get('skip_train', 0)),
+                        new=probe_windows(p['new'], p['cols'], p['n']))
+            self.probe, self.probe_every = Probe(sets, nm.mins, nm.maxs, SE2Augment(nm.mins, nm.maxs, shift=0.)), int(p['every'])
+
+    def set_lr(self):
+        if not self.lr_total:
+            return
+        k = min(1., self.step / max(1, self.lr_total))
+        lr = self.lr_min + 0.5 * (self.lr0 - self.lr_min) * (1 + np.cos(np.pi * k))
+        if self.step < self.lr_warmup:
+            lr = self.lr0 * (self.step + 1) / self.lr_warmup
+        for g in self.optimizer.param_groups:
+            g['lr'] = float(lr)
+
+    def run_probe(self):
+        import json
+        row = dict(step=self.step, lr=self.optimizer.param_groups[0]['lr'],
+                   grad_norm=float(np.mean(self.grad_norms)) if self.grad_norms else None,
+                   ema=self.probe(self.ema_model), raw=self.probe(self.model))
+        self.grad_norms = []
+        with open(os.path.join(self.logdir, 'probe.jsonl'), 'a') as f:
+            f.write(json.dumps(row) + '\n')
+        e = row['ema']
+        print(f"[probe] {self.step}: train {e['train'][0]:.5f} new {e['new'][0]:.5f} | fine detail (noise < 64) "
+              f"train {e['train'][1]:.6f} new {e['new'][1]:.6f} | planner frame new {e['new_root'][0]:.5f}", flush=True)
 
     def reset_parameters(self):
         self.ema_model.load_state_dict(self.model.state_dict())
@@ -106,6 +152,9 @@ class OgB_Stgl_Sml_Trainer_v1(object):
                 # batch = batch_to_device(batch)
                 obs_trajs, act_trajs, cond_st_gl = utils.to_device_tp(*batch, device=self.device)
                 
+                if self.augment is not None:
+                    obs_trajs = self.augment(obs_trajs)
+                    cond_st_gl = {0: obs_trajs[:, 0], self.model.horizon - 1: obs_trajs[:, -1]}
                 if self.model.tr_cond_type == 'no':
                     cond_st_gl = {}
                 # loss, infos = self.model.loss(*batch)
@@ -116,11 +165,19 @@ class OgB_Stgl_Sml_Trainer_v1(object):
                 loss = loss / self.gradient_accumulate_every
                 loss.backward()
 
+            if self.grad_clip or (self.probe is not None and self.step % 10 == 0):
+                gn = torch.nn.utils.clip_grad_norm_(self.model.parameters(), self.grad_clip or float('inf'))
+                if self.step % 10 == 0:
+                    self.grad_norms.append(float(gn))
+            self.set_lr()
             self.optimizer.step()
             self.optimizer.zero_grad()
 
             if self.step % self.update_ema_every == 0:
                 self.step_ema()
+
+            if self.probe is not None and self.step % self.probe_every == 0:
+                self.run_probe()
 
             if self.step % self.save_freq == 0:
                 label = self.step // self.label_freq * self.label_freq
@@ -166,6 +223,8 @@ class OgB_Stgl_Sml_Trainer_v1(object):
             'model': self.model.state_dict(),
             'ema': self.ema_model.state_dict()
         }
+        if not self.save_raw:
+            data['model'] = None
         savepath = os.path.join(self.logdir, f'state_{epoch}.pt')
         torch.save(data, savepath)
         utils.print_color(f'[ utils/training ] Saved model to {savepath}', c='y')
@@ -174,7 +233,7 @@ class OgB_Stgl_Sml_Trainer_v1(object):
     def load4resume(self, loadpath):
         ## Dec 26
         data = torch.load(loadpath)
-        self.model.load_state_dict(data['model'])
+        self.model.load_state_dict(data['model'] or data['ema'])
         self.ema_model.load_state_dict(data['ema'])
         self.step = data['step']
 
