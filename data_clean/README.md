@@ -2,7 +2,8 @@
 
 This folder holds every data file used to train the current best G1 soccer model (walk → dribble → kick).
 It also has the files those were built from, and the recipe for each. Written 2026-12-20; the git copy, the md5 lists
-and the cloud copy on OneDrive (section 0) were added the same day.
+and the cloud copy on OneDrive (section 0) were added the same day. **What exactly ran in the 14D training, and how to
+restore or retrain it: `TRAINING_14D.md`** (2026-12-23).
 
 The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_40000` = 80k steps)**, plus the reference MLP
 **`mlp6d_taps_aug8`**, plus the frozen CF-Track tracker. Code: `/home/projects/crml-prj10844/g1_4d_mlp` (README.md and PROGRESS.md there).
@@ -23,12 +24,19 @@ The model is the **14D diffusion `diffusion14d_ms_v4` (checkpoint label `state_4
 |---|---|---|
 | Cluster: `~/g1_diffusion/data_clean` (= `g1_4d_mlp/data_clean` in the project) | everything, as hard links and symlinks | already there |
 | Cluster: any git checkout of the repo, e.g. `~/g1_diffusion/G1_4d_mlp_repo` | the same, rebuilt from the originals | `bash data_clean/link_data.sh` |
-| git: `data_clean/` of `git@github.com:ShalevShriki/g1_diffuser_soccer.git` (the old name G1_4d_mlp redirects) | this README, `MANIFEST.tsv`, `MD5SUMS`, `LINKS.tsv`, `TARS.md5`, the scripts, the empty folders | `git clone` |
-| OneDrive (Technion Microsoft 365): folder `G1_4d_mlp_data_clean` | everything (76 GB): data, the two models with all 5 checkpoints of the 14D run, the human clips | `bash data_clean/fetch_from_cloud.sh` |
+| git: `data_clean/` of `git@github.com:ShalevShriki/g1_diffuser_soccer.git` (the old name G1_4d_mlp redirects) | this README, `TRAINING_14D.md` (+ `_code.md5`, `_pip_freeze.txt`), `MANIFEST.tsv`, `MD5SUMS`, `LINKS.tsv`, `TARS.md5`, the scripts, the empty folders | `git clone` |
+| OneDrive (Technion Microsoft 365), **My files > `G1_4d_mlp_data_clean`** | everything (76 GB): data, the two models with all 5 checkpoints of the 14D run, the human clips | `bash data_clean/fetch_from_cloud.sh` |
 
-**Status: uploaded 2026-12-20 (09:32-10:12 from the login node, ~40 MB/s): 87 files, 76.4 GB (71.1 GiB).** `rclone check`
-found 0 differences for all 87 (OneDrive's QuickXorHash of each file against the file on the cluster). Only the account owner
-sees the folder until it is shared from OneDrive.
+**Status: uploaded to My files 2026-12-23 (17:47-21:17 from the login node, ~3 MB/s): 87 files, 76.4 GB (71.1 GiB).**
+`rclone check` found 0 differences (OneDrive's QuickXorHash of each file against the file on the cluster). Web address (owner's
+account): `https://technionmail-my.sharepoint.com/personal/<user>_campus_technion_ac_il/Documents/G1_4d_mlp_data_clean`.
+Only the account owner sees the folder until it is shared from OneDrive. The first upload (2026-12-20) went to a hidden drive of
+the same account (pitfall 8); its 87 files have the same OneDrive hashes as the new copy.
+
+**Four checkpoints are only in the cloud.** `state_0`, `state_80000`, `state_120000` and `state_160000.pt` of the 14D run (not used;
+md5s in `MD5SUMS.old_ckpt`) were deleted from the run folder on the cluster on 2026-12-23 at 19:26 by the planned disk
+cleanup (step P5, intermediate checkpoints; log `~/g1_diffusion/cleanup/deleted_2026-12-23.log`), after the upload. OneDrive
+has them; on the cluster `6_models_symlinks/diffusion14d_ms_v4/` now has only `state_40000.pt` (the one in use) and the config files.
 
 **`link_data.sh` (cluster).** Hard-links every row of `MANIFEST.tsv` from its `original_path` (and its `.parts` folder when
 `parts_files` is filled), symlinks the rows of `LINKS.tsv` (models, human clips), and makes a symlink wherever a hard link is
@@ -44,6 +52,7 @@ refused. It never deletes and leaves existing files alone; at the end it checks 
 `onedrive` (`~/.config/rclone/rclone.conf`). Google Drive was tried first: rclone's shared Google app was over Google's sign-in
 limit, and a free Gmail Drive holds only 15 GB. A new remote: `rclone config create onedrive onedrive`, then log in with the
 Technion account in the browser that opens (from Cursor the link opens on your own computer; port 53682 must be forwarded).
+Then check that the remote is the drive called "OneDrive" (= My files), not a hidden one (pitfall 8).
 
 **Upload (cluster, once).** `bash data_clean/upload_to_cloud.sh` (default `REMOTE=onedrive:G1_4d_mlp_data_clean`), then commit
 the new `TARS.md5`. It writes the tars to the login node's local disk first (`STAGE`, ~22 GB, removed at the end), uploads
@@ -99,6 +108,7 @@ The settings of the first rows are not in the project code. They are in `~/g1_di
 ```
 data_clean/
 ├── README.md, MANIFEST.tsv, MD5SUMS (+ .old_ckpt), LINKS.tsv, TARS.md5   docs and file lists (also in git)
+├── TRAINING_14D.md (+ _code.md5, _pip_freeze.txt)                         what ran in the 14D training, how to restore it
 ├── link_data.sh, upload_to_cloud.sh, fetch_from_cloud.sh                   section 0
 ├── 0_sources_symlinks/OmniContact-Dataset     human soccer clips (Hugging Face), the root of all recorded kicks
 ├── 1_kick/                                    walk -> ONE kick, no dribbling
@@ -315,3 +325,9 @@ A test seed gives the same layouts as `gen_dribble_kick.py` with that seed. **Pi
    - `g1soccer_kicks_right_bg.npz`: ball-goal frame test
    - `g1soccer_kick_full / _test / _try4`, `cfgen_test`, `hf_test`: early tests
 7. **A "touch" is not a kick:** report kicks by ball speed (`g1_4d/kick_outcome.py`) and goals (`at_goal`), not "touched".
+8. **rclone can pick a hidden OneDrive drive.** `rclone config create onedrive onedrive` (and `config update`) chose the account's
+   hidden drive "PersonalCacheLibrary" without asking, so the 2026-12-20 upload did not show in My files
+   (it went to `.../Lists/PersonalCacheLibrary/G1_4d_mlp_data_clean`). The right drive is the one named "OneDrive"
+   (Microsoft Graph `GET /me/drive`; web address `.../personal/<user>/Documents`). Fix: put its id on the `drive_id` line of
+   `~/.config/rclone/rclone.conf` by hand (`config update` logs in again and picks the wrong drive again), then upload a test file
+   and look for it in My files.

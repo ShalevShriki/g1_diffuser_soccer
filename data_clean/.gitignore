@@ -1,4 +1,4 @@
-# The data itself is on the cluster (~/g1_diffusion/data_clean) and on Google Drive, not in git: README section 0.
+# The data itself is on the cluster (~/g1_diffusion/data_clean) and on OneDrive, not in git: README section 0.
 # git keeps only the docs, the file lists and the scripts of this folder (and empty .gitkeep files for the layout).
 *
 !*/
@@ -6,6 +6,7 @@
 !.gitignore
 !.gitkeep
 !/README.md
+!/TRAINING_14D*
 !/MANIFEST.tsv
 !/LINKS.tsv
 !/MD5SUMS
