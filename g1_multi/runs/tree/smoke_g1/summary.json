@@ -1,0 +1,42 @@
+{
+ "args": {
+  "planner": "tree",
+  "keeper": "g1",
+  "n_attackers": 2,
+  "n": 1,
+  "first_seed": 0,
+  "workers": 1,
+  "port": 5603,
+  "depth": 3,
+  "width": 8,
+  "particles": 32,
+  "max_calls": 16,
+  "seconds": 200.0,
+  "out": "runs/tree/smoke_g1"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "planner": "tree",
+   "keeper": "g1",
+   "n_attackers": 2,
+   "seconds": 53.7,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 6,
+   "plans": [
+    "Attacker 1: dribble +0 deg -> tap",
+    "Attacker 1: shoot aim +0.40 m thr 4 -> kick",
+    "Attacker 1: pass right -> kick",
+    "Attacker 2: pass front -> kick",
+    "Attacker 1: dribble +40 deg -> tap",
+    "Attacker 2: shoot aim -0.20 m thr 3 -> kick"
+   ],
+   "decide_ms": 160.5,
+   "first_p_goal": 0.062
+  }
+ ]
+}

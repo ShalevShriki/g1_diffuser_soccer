@@ -1,0 +1,449 @@
+{
+ "summary": {
+  "game": "pass",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 6,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.7,
+    "strict_kick": false,
+    "ball_end": [
+     1.83,
+     0.06
+    ],
+    "ball_moved": 0.18,
+    "receiver": "robot2",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.53,
+     2.37
+    ]
+   },
+   {
+    "robot": "robot2",
+    "source": "Diffusion",
+    "max_ball_speed": 0.95,
+    "strict_kick": false,
+    "ball_end": [
+     1.37,
+     0.19
+    ],
+    "ball_moved": 0.48,
+    "receiver": "robot0",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.13,
+     0.6
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.37,
+     0.19
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot2",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.58,
+     0.58
+    ]
+   },
+   {
+    "robot": "robot2",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.65,
+     -0.05
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot0",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.48,
+     0.48
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.48,
+    "strict_kick": false,
+    "ball_end": [
+     1.83,
+     -0.1
+    ],
+    "ball_moved": 0.19,
+    "receiver": "robot2",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.22,
+     0.2
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.16,
+    "strict_kick": false,
+    "ball_end": [
+     1.84,
+     -0.1
+    ],
+    "ball_moved": 0.01,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.41,
+     2.41
+    ]
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.84,
+     -0.1
+    ],
+    "ball_moved": 0.0
+   }
+  ],
+  "fell": [
+   "robot0",
+   "robot2"
+  ],
+  "touches": [
+   [
+    12.44,
+    "robot0"
+   ],
+   [
+    33.65,
+    "robot2"
+   ],
+   [
+    56.26,
+    "robot0"
+   ],
+   [
+    81.42,
+    "robot2"
+   ],
+   [
+    98.84,
+    "robot2"
+   ],
+   [
+    104.71,
+    "robot2"
+   ]
+  ],
+  "n_robots": 3,
+  "reference_source": "Diffusion",
+  "sim_seconds": 120.0,
+  "wall_seconds": 86.2,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0,
+   "robot2": 0
+  },
+  "video": "runs/pass3_4d_mlp.mp4"
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    0.57,
+    1.15
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.99
+  },
+  {
+   "t": 13.68,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.7,
+   "strict_kick": false,
+   "ball_end": [
+    1.83,
+    0.06
+   ],
+   "ball_moved": 0.18,
+   "receiver": "robot2",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.53,
+    2.37
+   ]
+  },
+  {
+   "t": 13.68,
+   "msg": "robot2 approaches (ball 2.37 m, kick range 0.8-2.3 m)",
+   "stance": [
+    3.0,
+    -0.52
+   ]
+  },
+  {
+   "t": 21.54,
+   "msg": "robot2 kicks",
+   "goal": [
+    0.49,
+    0.72
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.83,
+    0.06
+   ],
+   "dist": 1.38
+  },
+  {
+   "t": 34.84,
+   "msg": "kick result",
+   "robot": "robot2",
+   "source": "Diffusion",
+   "max_ball_speed": 0.95,
+   "strict_kick": false,
+   "ball_end": [
+    1.37,
+    0.19
+   ],
+   "ball_moved": 0.48,
+   "receiver": "robot0",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.13,
+    0.6
+   ]
+  },
+  {
+   "t": 34.84,
+   "msg": "robot0 approaches (ball 0.60 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.08,
+    0.36
+   ]
+  },
+  {
+   "t": 42.3,
+   "msg": "robot0 kicks",
+   "goal": [
+    2.86,
+    -0.01
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.37,
+    0.19
+   ],
+   "dist": 1.27
+  },
+  {
+   "t": 55.6,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.37,
+    0.19
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot2",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.58,
+    0.58
+   ]
+  },
+  {
+   "t": 55.6,
+   "msg": "robot2 approaches (ball 0.58 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.07,
+    0.2
+   ]
+  },
+  {
+   "t": 62.52,
+   "msg": "robot2 kicks",
+   "goal": [
+    2.87,
+    0.18
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.65,
+    -0.05
+   ],
+   "dist": 1.55
+  },
+  {
+   "t": 75.82,
+   "msg": "kick result",
+   "robot": "robot2",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.65,
+    -0.05
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot0",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.48,
+    0.48
+   ]
+  },
+  {
+   "t": 75.82,
+   "msg": "robot0 approaches (ball 0.48 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.54,
+    -0.73
+   ]
+  },
+  {
+   "t": 81.1,
+   "msg": "robot0 kicks",
+   "goal": [
+    2.93,
+    0.73
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.65,
+    -0.05
+   ],
+   "dist": 1.58
+  },
+  {
+   "t": 94.4,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.48,
+   "strict_kick": false,
+   "ball_end": [
+    1.83,
+    -0.1
+   ],
+   "ball_moved": 0.19,
+   "receiver": "robot2",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.22,
+    0.2
+   ]
+  },
+  {
+   "t": 94.4,
+   "msg": "robot0 kicks",
+   "goal": [
+    3.53,
+    0.02
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.83,
+    -0.1
+   ],
+   "dist": 0.93
+  },
+  {
+   "t": 107.7,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.16,
+   "strict_kick": false,
+   "ball_end": [
+    1.84,
+    -0.1
+   ],
+   "ball_moved": 0.01,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.41,
+    2.41
+   ]
+  },
+  {
+   "t": 107.7,
+   "msg": "robot1 approaches (ball 2.41 m, kick range 0.8-2.3 m)",
+   "stance": [
+    3.14,
+    -0.14
+   ]
+  },
+  {
+   "t": 109.62,
+   "msg": "robot1 kicks",
+   "goal": [
+    -1.5,
+    0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.84,
+    -0.1
+   ],
+   "dist": 1.33
+  },
+  {
+   "t": 120.0,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.84,
+    -0.1
+   ],
+   "ball_moved": 0.0
+  }
+ ],
+ "args": {
+  "n_robots": 3,
+  "game": "pass",
+  "seconds": 120.0,
+  "reference_source": "Diffusion",
+  "planner_addr": "127.0.0.1:5601",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "seed": 0,
+  "video": "runs/pass3_4d_mlp.mp4",
+  "out": "runs/pass3_4d_mlp.json"
+ }
+}

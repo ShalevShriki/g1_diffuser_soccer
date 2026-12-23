@@ -1,0 +1,244 @@
+{
+ "summary": {
+  "game": "duel",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 0,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.71,
+    "strict_kick": false,
+    "ball_end": [
+     2.16,
+     0.02
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.22,
+     0.2
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.76,
+     -0.31
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.3,
+    "strict_kick": false,
+    "ball_end": [
+     2.64,
+     -0.15
+    ]
+   }
+  ],
+  "fell": [
+   "robot1"
+  ],
+  "touches": [
+   [
+    2.36,
+    "robot0"
+   ],
+   [
+    4.07,
+    "robot0"
+   ],
+   [
+    8.24,
+    "robot0"
+   ],
+   [
+    8.6,
+    "robot0"
+   ],
+   [
+    14.75,
+    "robot0"
+   ],
+   [
+    19.75,
+    "robot0"
+   ]
+  ],
+  "n_robots": 2,
+  "reference_source": "CFgen",
+  "sim_seconds": 50.0,
+  "wall_seconds": 12.5,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  }
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 2.0
+  },
+  {
+   "t": 0.38,
+   "msg": "robot1 guards its goal",
+   "spot": [
+    3.3,
+    0.0
+   ]
+  },
+  {
+   "t": 7.48,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.71,
+   "strict_kick": false,
+   "ball_end": [
+    2.16,
+    0.02
+   ]
+  },
+  {
+   "t": 7.48,
+   "msg": "robot0 approaches (ball 0.29 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.86,
+    0.02
+   ]
+  },
+  {
+   "t": 12.9,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.22,
+    0.2
+   ],
+   "dist": 1.59
+  },
+  {
+   "t": 19.84,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.22,
+    0.2
+   ]
+  },
+  {
+   "t": 19.84,
+   "msg": "robot0 approaches (ball 0.21 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.92,
+    0.29
+   ]
+  },
+  {
+   "t": 27.46,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.76,
+    -0.31
+   ],
+   "dist": 2.02
+  },
+  {
+   "t": 35.66,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.76,
+    -0.31
+   ]
+  },
+  {
+   "t": 35.66,
+   "msg": "robot0 approaches (ball 0.44 m, kick range 0.8-2.3 m)",
+   "stance": [
+    1.47,
+    -0.45
+   ]
+  },
+  {
+   "t": 43.7,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.61,
+    -0.18
+   ],
+   "dist": 1.18
+  },
+  {
+   "t": 50.0,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.3,
+   "strict_kick": false,
+   "ball_end": [
+    2.64,
+    -0.15
+   ]
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "duel",
+  "seconds": 20.0,
+  "reference_source": "CFgen",
+  "planner_addr": "",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "seed": 0,
+  "video": "",
+  "out": "runs/smoke_duel.json"
+ }
+}

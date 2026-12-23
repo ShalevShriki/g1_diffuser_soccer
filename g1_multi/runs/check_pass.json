@@ -1,0 +1,159 @@
+{
+ "summary": {
+  "game": "pass",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 3,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 1.23,
+    "strict_kick": false,
+    "ball_end": [
+     2.48,
+     0.27
+    ],
+    "ball_moved": 0.55,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.1,
+     1.63
+    ]
+   },
+   {
+    "robot": "robot1",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.48,
+     0.27
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot0",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.58,
+     0.58
+    ]
+   }
+  ],
+  "fell": [],
+  "touches": [
+   [
+    5.88,
+    "robot0"
+   ],
+   [
+    19.62,
+    "robot1"
+   ]
+  ],
+  "n_robots": 2,
+  "reference_source": "CFgen",
+  "sim_seconds": 20.0,
+  "wall_seconds": 9.3,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  }
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    3.5,
+    0.03
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.99
+  },
+  {
+   "t": 7.5,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 1.23,
+   "strict_kick": false,
+   "ball_end": [
+    2.48,
+    0.27
+   ],
+   "ball_moved": 0.55,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.1,
+    1.63
+   ]
+  },
+  {
+   "t": 7.5,
+   "msg": "robot1 kicks",
+   "goal": [
+    3.82,
+    0.95
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.48,
+    0.27
+   ],
+   "dist": 1.63
+  },
+  {
+   "t": 17.94,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.48,
+    0.27
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot0",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.58,
+    0.58
+   ]
+  },
+  {
+   "t": 17.94,
+   "msg": "robot0 approaches (ball 0.58 m, kick range 0.8-2.3 m)",
+   "stance": [
+    3.61,
+    0.92
+   ]
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "pass",
+  "seconds": 20.0,
+  "reference_source": "CFgen",
+  "planner_addr": "",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "max_shots": 3,
+  "seed": 0,
+  "video": "",
+  "out": "runs/check_pass.json"
+ }
+}

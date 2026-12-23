@@ -1,0 +1,1116 @@
+{
+ "summary": {
+  "game": "pass",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 5,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.0,
+     0.0
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.1,
+     2.1
+    ]
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 2.12,
+    "strict_kick": true,
+    "ball_end": [
+     3.25,
+     -1.82
+    ],
+    "ball_moved": 2.21,
+    "receiver": "robot0",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.06,
+     2.26
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     3.25,
+     -1.82
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.42,
+     2.42
+    ]
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     3.25,
+     -1.82
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot0",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.16,
+     0.16
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 1.48,
+    "strict_kick": false,
+    "ball_end": [
+     2.26,
+     -1.33
+    ],
+    "ball_moved": 0.77,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     0.95,
+     0.57
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 1.3,
+    "strict_kick": false,
+    "ball_end": [
+     2.42,
+     -0.94
+    ],
+    "ball_moved": 0.42
+   },
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.39,
+    "strict_kick": false,
+    "ball_end": [
+     2.47,
+     -0.98
+    ],
+    "ball_moved": 0.06
+   }
+  ],
+  "fell": [
+   "robot0",
+   "robot1"
+  ],
+  "touches": [
+   [
+    14.79,
+    "robot0"
+   ],
+   [
+    15.43,
+    "robot0"
+   ],
+   [
+    62.7,
+    "robot0"
+   ],
+   [
+    81.53,
+    "robot0"
+   ],
+   [
+    82.31,
+    "robot1"
+   ],
+   [
+    94.67,
+    "robot0"
+   ],
+   [
+    94.73,
+    "robot1"
+   ],
+   [
+    94.73,
+    "robot0"
+   ],
+   [
+    94.73,
+    "robot1"
+   ],
+   [
+    94.76,
+    "robot0"
+   ],
+   [
+    95.05,
+    "robot1"
+   ],
+   [
+    111.31,
+    "robot1"
+   ],
+   [
+    113.53,
+    "robot1"
+   ],
+   [
+    113.89,
+    "robot1"
+   ],
+   [
+    114.23,
+    "robot1"
+   ],
+   [
+    115.64,
+    "robot1"
+   ],
+   [
+    115.9,
+    "robot0"
+   ],
+   [
+    115.9,
+    "robot1"
+   ],
+   [
+    115.91,
+    "robot0"
+   ],
+   [
+    115.91,
+    "robot1"
+   ],
+   [
+    115.92,
+    "robot0"
+   ],
+   [
+    115.92,
+    "robot1"
+   ],
+   [
+    115.92,
+    "robot0"
+   ],
+   [
+    115.92,
+    "robot1"
+   ],
+   [
+    115.92,
+    "robot0"
+   ],
+   [
+    115.92,
+    "robot1"
+   ],
+   [
+    115.93,
+    "robot0"
+   ],
+   [
+    115.93,
+    "robot1"
+   ],
+   [
+    115.94,
+    "robot0"
+   ],
+   [
+    115.94,
+    "robot1"
+   ],
+   [
+    115.94,
+    "robot0"
+   ],
+   [
+    115.94,
+    "robot1"
+   ],
+   [
+    115.95,
+    "robot0"
+   ],
+   [
+    115.95,
+    "robot1"
+   ],
+   [
+    115.95,
+    "robot0"
+   ],
+   [
+    115.95,
+    "robot1"
+   ],
+   [
+    115.95,
+    "robot0"
+   ],
+   [
+    115.95,
+    "robot1"
+   ],
+   [
+    115.96,
+    "robot0"
+   ],
+   [
+    115.97,
+    "robot1"
+   ],
+   [
+    115.97,
+    "robot0"
+   ],
+   [
+    115.97,
+    "robot1"
+   ],
+   [
+    115.98,
+    "robot0"
+   ],
+   [
+    115.98,
+    "robot1"
+   ],
+   [
+    115.98,
+    "robot0"
+   ],
+   [
+    115.98,
+    "robot1"
+   ],
+   [
+    115.98,
+    "robot0"
+   ],
+   [
+    115.98,
+    "robot1"
+   ],
+   [
+    115.99,
+    "robot0"
+   ],
+   [
+    115.99,
+    "robot1"
+   ],
+   [
+    116.0,
+    "robot0"
+   ],
+   [
+    116.0,
+    "robot1"
+   ],
+   [
+    116.0,
+    "robot0"
+   ],
+   [
+    116.0,
+    "robot1"
+   ],
+   [
+    116.0,
+    "robot0"
+   ],
+   [
+    116.0,
+    "robot1"
+   ],
+   [
+    116.01,
+    "robot0"
+   ],
+   [
+    116.01,
+    "robot1"
+   ],
+   [
+    116.02,
+    "robot0"
+   ],
+   [
+    116.02,
+    "robot1"
+   ],
+   [
+    116.02,
+    "robot0"
+   ],
+   [
+    116.02,
+    "robot1"
+   ],
+   [
+    116.03,
+    "robot0"
+   ],
+   [
+    116.03,
+    "robot1"
+   ],
+   [
+    116.03,
+    "robot0"
+   ],
+   [
+    116.03,
+    "robot1"
+   ],
+   [
+    116.03,
+    "robot0"
+   ],
+   [
+    116.03,
+    "robot1"
+   ],
+   [
+    116.04,
+    "robot0"
+   ],
+   [
+    116.04,
+    "robot1"
+   ],
+   [
+    116.05,
+    "robot0"
+   ],
+   [
+    116.06,
+    "robot1"
+   ],
+   [
+    116.08,
+    "robot0"
+   ],
+   [
+    116.08,
+    "robot1"
+   ],
+   [
+    116.08,
+    "robot0"
+   ],
+   [
+    116.08,
+    "robot1"
+   ],
+   [
+    116.09,
+    "robot0"
+   ],
+   [
+    116.09,
+    "robot1"
+   ],
+   [
+    116.09,
+    "robot0"
+   ],
+   [
+    116.09,
+    "robot1"
+   ],
+   [
+    116.09,
+    "robot0"
+   ],
+   [
+    116.09,
+    "robot1"
+   ],
+   [
+    116.1,
+    "robot0"
+   ],
+   [
+    116.1,
+    "robot1"
+   ],
+   [
+    116.11,
+    "robot0"
+   ],
+   [
+    116.11,
+    "robot1"
+   ],
+   [
+    116.11,
+    "robot0"
+   ],
+   [
+    116.11,
+    "robot1"
+   ],
+   [
+    116.12,
+    "robot0"
+   ],
+   [
+    116.12,
+    "robot1"
+   ],
+   [
+    116.12,
+    "robot0"
+   ],
+   [
+    116.12,
+    "robot1"
+   ],
+   [
+    116.12,
+    "robot0"
+   ],
+   [
+    116.12,
+    "robot1"
+   ],
+   [
+    116.13,
+    "robot0"
+   ],
+   [
+    116.13,
+    "robot1"
+   ],
+   [
+    116.14,
+    "robot0"
+   ],
+   [
+    116.14,
+    "robot1"
+   ],
+   [
+    116.14,
+    "robot0"
+   ],
+   [
+    116.14,
+    "robot1"
+   ],
+   [
+    116.14,
+    "robot0"
+   ],
+   [
+    116.14,
+    "robot1"
+   ],
+   [
+    116.15,
+    "robot0"
+   ],
+   [
+    116.15,
+    "robot1"
+   ],
+   [
+    116.16,
+    "robot0"
+   ],
+   [
+    116.16,
+    "robot1"
+   ],
+   [
+    116.16,
+    "robot0"
+   ],
+   [
+    116.16,
+    "robot1"
+   ],
+   [
+    116.17,
+    "robot0"
+   ],
+   [
+    116.17,
+    "robot1"
+   ],
+   [
+    116.17,
+    "robot0"
+   ],
+   [
+    116.17,
+    "robot1"
+   ],
+   [
+    116.17,
+    "robot0"
+   ],
+   [
+    116.17,
+    "robot1"
+   ],
+   [
+    116.18,
+    "robot0"
+   ],
+   [
+    116.18,
+    "robot1"
+   ],
+   [
+    116.19,
+    "robot0"
+   ],
+   [
+    116.19,
+    "robot1"
+   ],
+   [
+    116.19,
+    "robot0"
+   ],
+   [
+    116.19,
+    "robot1"
+   ],
+   [
+    116.2,
+    "robot0"
+   ],
+   [
+    116.2,
+    "robot1"
+   ],
+   [
+    116.2,
+    "robot0"
+   ],
+   [
+    116.31,
+    "robot1"
+   ],
+   [
+    116.31,
+    "robot0"
+   ],
+   [
+    116.31,
+    "robot1"
+   ],
+   [
+    116.31,
+    "robot0"
+   ],
+   [
+    116.31,
+    "robot1"
+   ],
+   [
+    116.32,
+    "robot0"
+   ],
+   [
+    116.32,
+    "robot1"
+   ],
+   [
+    116.33,
+    "robot0"
+   ],
+   [
+    116.33,
+    "robot1"
+   ],
+   [
+    116.33,
+    "robot0"
+   ],
+   [
+    116.33,
+    "robot1"
+   ],
+   [
+    116.34,
+    "robot0"
+   ],
+   [
+    116.34,
+    "robot1"
+   ],
+   [
+    116.34,
+    "robot0"
+   ],
+   [
+    116.34,
+    "robot1"
+   ],
+   [
+    116.34,
+    "robot0"
+   ],
+   [
+    116.34,
+    "robot1"
+   ],
+   [
+    116.35,
+    "robot0"
+   ],
+   [
+    116.35,
+    "robot1"
+   ],
+   [
+    116.36,
+    "robot0"
+   ],
+   [
+    116.36,
+    "robot1"
+   ],
+   [
+    116.36,
+    "robot0"
+   ],
+   [
+    116.36,
+    "robot1"
+   ],
+   [
+    116.37,
+    "robot0"
+   ],
+   [
+    116.37,
+    "robot1"
+   ],
+   [
+    116.37,
+    "robot0"
+   ],
+   [
+    116.37,
+    "robot1"
+   ],
+   [
+    116.38,
+    "robot0"
+   ],
+   [
+    116.38,
+    "robot1"
+   ],
+   [
+    116.38,
+    "robot0"
+   ],
+   [
+    116.38,
+    "robot1"
+   ],
+   [
+    116.39,
+    "robot0"
+   ],
+   [
+    116.39,
+    "robot1"
+   ],
+   [
+    116.39,
+    "robot0"
+   ],
+   [
+    116.39,
+    "robot1"
+   ],
+   [
+    116.39,
+    "robot0"
+   ],
+   [
+    116.39,
+    "robot1"
+   ],
+   [
+    116.4,
+    "robot0"
+   ],
+   [
+    116.4,
+    "robot1"
+   ],
+   [
+    116.41,
+    "robot0"
+   ],
+   [
+    116.41,
+    "robot1"
+   ],
+   [
+    116.41,
+    "robot0"
+   ],
+   [
+    116.41,
+    "robot1"
+   ],
+   [
+    116.42,
+    "robot0"
+   ],
+   [
+    116.42,
+    "robot1"
+   ],
+   [
+    116.42,
+    "robot0"
+   ],
+   [
+    116.42,
+    "robot1"
+   ],
+   [
+    116.42,
+    "robot0"
+   ],
+   [
+    116.42,
+    "robot1"
+   ],
+   [
+    116.43,
+    "robot0"
+   ],
+   [
+    116.43,
+    "robot1"
+   ],
+   [
+    116.44,
+    "robot0"
+   ],
+   [
+    116.48,
+    "robot1"
+   ],
+   [
+    116.56,
+    "robot0"
+   ]
+  ],
+  "n_robots": 2,
+  "reference_source": "Diffusion",
+  "sim_seconds": 116.8,
+  "wall_seconds": 68.9,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  },
+  "video": "runs/pass_4d_mlp.mp4"
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    3.5,
+    0.03
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.99
+  },
+  {
+   "t": 13.68,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.0,
+    0.0
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.1,
+    2.1
+   ]
+  },
+  {
+   "t": 13.68,
+   "msg": "robot1 kicks",
+   "goal": [
+    3.5,
+    -0.01
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 2.1
+  },
+  {
+   "t": 26.98,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 2.12,
+   "strict_kick": true,
+   "ball_end": [
+    3.25,
+    -1.82
+   ],
+   "ball_moved": 2.21,
+   "receiver": "robot0",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.06,
+    2.26
+   ]
+  },
+  {
+   "t": 26.98,
+   "msg": "robot0 kicks",
+   "goal": [
+    2.22,
+    -0.52
+   ],
+   "source": "Diffusion",
+   "ball": [
+    3.25,
+    -1.82
+   ],
+   "dist": 2.26
+  },
+  {
+   "t": 40.28,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    3.25,
+    -1.82
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.42,
+    2.42
+   ]
+  },
+  {
+   "t": 40.28,
+   "msg": "robot1 approaches (ball 2.42 m, kick range 0.8-2.3 m)",
+   "stance": [
+    4.16,
+    -2.75
+   ]
+  },
+  {
+   "t": 48.6,
+   "msg": "robot1 kicks",
+   "goal": [
+    2.2,
+    -0.75
+   ],
+   "source": "Diffusion",
+   "ball": [
+    3.25,
+    -1.82
+   ],
+   "dist": 1.36
+  },
+  {
+   "t": 61.9,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    3.25,
+    -1.82
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot0",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.16,
+    0.16
+   ]
+  },
+  {
+   "t": 61.9,
+   "msg": "robot0 approaches (ball 0.16 m, kick range 0.8-2.3 m)",
+   "stance": [
+    4.3,
+    -2.58
+   ]
+  },
+  {
+   "t": 69.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    2.03,
+    -0.94
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.84,
+    -1.83
+   ],
+   "dist": 1.82
+  },
+  {
+   "t": 82.68,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 1.48,
+   "strict_kick": false,
+   "ball_end": [
+    2.26,
+    -1.33
+   ],
+   "ball_moved": 0.77,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    0.95,
+    0.57
+   ]
+  },
+  {
+   "t": 82.68,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    -0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.26,
+    -1.33
+   ],
+   "dist": 0.83
+  },
+  {
+   "t": 95.98,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 1.3,
+   "strict_kick": false,
+   "ball_end": [
+    2.42,
+    -0.94
+   ],
+   "ball_moved": 0.42
+  },
+  {
+   "t": 95.98,
+   "msg": "robot0 approaches (ball 0.52 m, kick range 0.8-2.3 m)",
+   "stance": [
+    1.18,
+    -1.33
+   ]
+  },
+  {
+   "t": 100.96,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    2.42,
+    -0.94
+   ],
+   "dist": 1.24
+  },
+  {
+   "t": 114.26,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.39,
+   "strict_kick": false,
+   "ball_end": [
+    2.47,
+    -0.98
+   ],
+   "ball_moved": 0.06
+  },
+  {
+   "t": 114.26,
+   "msg": "robot0 approaches (ball 0.24 m, kick range 0.8-2.3 m)",
+   "stance": [
+    1.23,
+    -1.38
+   ]
+  },
+  {
+   "t": 116.76,
+   "msg": "all robots fell; stop"
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "pass",
+  "seconds": 120.0,
+  "reference_source": "Diffusion",
+  "planner_addr": "127.0.0.1:5601",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "seed": 0,
+  "video": "runs/pass_4d_mlp.mp4",
+  "out": "runs/pass_4d_mlp.json"
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "summary": {
+  "game": "duel",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 0,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     2.11,
+     -0.18
+    ]
+   }
+  ],
+  "fell": [],
+  "touches": [
+   [
+    8.31,
+    "robot0"
+   ],
+   [
+    9.38,
+    "robot0"
+   ],
+   [
+    21.32,
+    "robot0"
+   ],
+   [
+    38.14,
+    "robot0"
+   ]
+  ],
+  "n_robots": 2,
+  "reference_source": "CFgen",
+  "sim_seconds": 40.0,
+  "wall_seconds": 20.9,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  },
+  "video": "runs/duel_cfgen_smoke.mp4"
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.99
+  },
+  {
+   "t": 0.38,
+   "msg": "robot1 guards its goal",
+   "spot": [
+    3.3,
+    0.0
+   ]
+  },
+  {
+   "t": 7.44,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "t": 7.44,
+   "msg": "robot0 approaches (ball 0.12 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.7,
+    0.0
+   ]
+  },
+  {
+   "t": 10.44,
+   "msg": "restart (out): ball to the centre, robots home"
+  },
+  {
+   "t": 10.84,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.0
+  },
+  {
+   "t": 20.36,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "t": 20.36,
+   "msg": "robot0 approaches (ball 0.18 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.7,
+    0.0
+   ]
+  },
+  {
+   "t": 20.36,
+   "msg": "robot1 guards its goal",
+   "spot": [
+    3.3,
+    0.0
+   ]
+  },
+  {
+   "t": 28.52,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.11,
+    -0.18
+   ],
+   "dist": 1.33
+  },
+  {
+   "t": 36.46,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    2.11,
+    -0.18
+   ]
+  },
+  {
+   "t": 36.46,
+   "msg": "robot0 approaches (ball 0.26 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.81,
+    -0.26
+   ]
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "duel",
+  "seconds": 40.0,
+  "reference_source": "CFgen",
+  "planner_addr": "",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "seed": 0,
+  "video": "runs/duel_cfgen_smoke.mp4",
+  "out": "runs/duel_cfgen_smoke.json"
+ }
+}

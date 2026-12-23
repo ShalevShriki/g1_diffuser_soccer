@@ -1,0 +1,522 @@
+{
+ "args": {
+  "planner": "tree",
+  "keeper": "box",
+  "n_attackers": 2,
+  "n": 24,
+  "first_seed": 0,
+  "workers": 6,
+  "port": 5603,
+  "depth": 3,
+  "width": 8,
+  "particles": 32,
+  "max_calls": 16,
+  "seconds": 200.0,
+  "goal_width": 1.8,
+  "goal_height": 1.2,
+  "out": "runs/tree/tree_box_v4"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 45.2,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 4,
+   "plans": [
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 2: dribble +0 deg -> tap",
+    "Attacker 2: shoot aim +0.00 m thr 2 -> kick"
+   ],
+   "decide_ms": 115.8,
+   "first_p_goal": 0.562
+  },
+  {
+   "seed": 1,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 47.0,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 6,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: dribble +40 deg -> tap",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> tap",
+    "Attacker 1: kick-step -30 deg -> kick"
+   ],
+   "decide_ms": 119.8,
+   "first_p_goal": 0.625
+  },
+  {
+   "seed": 2,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 15.6,
+   "fell": [],
+   "result": "MISS",
+   "goal": false,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step -30 deg -> kick",
+    "Attacker 2: shoot aim +0.36 m thr 2 -> kick"
+   ],
+   "decide_ms": 147.6,
+   "first_p_goal": 0.562
+  },
+  {
+   "seed": 3,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 20.8,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: pass right -> kick",
+    "Attacker 2: dribble +0 deg -> tap",
+    "Attacker 2: shoot aim +0.36 m thr 2 -> tap"
+   ],
+   "decide_ms": 106.4,
+   "first_p_goal": 0.656
+  },
+  {
+   "seed": 4,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 31.2,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 4,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> tap",
+    "Attacker 1: kick-step -30 deg -> kick"
+   ],
+   "decide_ms": 122.5,
+   "first_p_goal": 0.594
+  },
+  {
+   "seed": 5,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 10.0,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 2,
+   "plans": [
+    "Attacker 1: dribble +40 deg -> tap",
+    "Attacker 2: shoot aim +0.68 m thr 2 -> tap"
+   ],
+   "decide_ms": 151.1,
+   "first_p_goal": 0.656
+  },
+  {
+   "seed": 6,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 18.8,
+   "fell": [],
+   "result": "MISS",
+   "goal": false,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: dribble +0 deg -> tap",
+    "Attacker 2: dribble +0 deg -> tap"
+   ],
+   "decide_ms": 96.7,
+   "first_p_goal": 0.625
+  },
+  {
+   "seed": 7,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 26.1,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: kick-step -30 deg -> kick",
+    "Attacker 2: shoot aim +0.00 m thr 2 -> kick"
+   ],
+   "decide_ms": 103.2,
+   "first_p_goal": 0.562
+  },
+  {
+   "seed": 8,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 23.1,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 2: shoot aim +0.00 m thr 2 -> tap",
+    "Attacker 2: shoot aim -0.36 m thr 2 -> kick"
+   ],
+   "decide_ms": 97.6,
+   "first_p_goal": 0.656
+  },
+  {
+   "seed": 9,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 21.8,
+   "fell": [],
+   "result": "SAVED (stopped in the keeper's area)",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 4,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: shoot aim +0.36 m thr 2 -> kick"
+   ],
+   "decide_ms": 99.3,
+   "first_p_goal": 0.531
+  },
+  {
+   "seed": 10,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 44.1,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 5,
+   "plans": [
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: shoot aim -0.36 m thr 2 -> kick",
+    "Attacker 2: kick-step +30 deg -> kick",
+    "Attacker 2: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step -30 deg -> kick"
+   ],
+   "decide_ms": 99.2,
+   "first_p_goal": 0.438
+  },
+  {
+   "seed": 11,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 25.8,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 2: shoot aim +0.00 m thr 2 -> tap",
+    "Attacker 2: dribble +0 deg -> tap"
+   ],
+   "decide_ms": 125.9,
+   "first_p_goal": 0.594
+  },
+  {
+   "seed": 12,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 42.4,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 6,
+   "plans": [
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 2: dribble +0 deg -> tap",
+    "Attacker 2: dribble +0 deg -> tap",
+    "Attacker 2: kick-step -30 deg -> kick",
+    "Attacker 2: pass front -> tap"
+   ],
+   "decide_ms": 103.9,
+   "first_p_goal": 0.438
+  },
+  {
+   "seed": 13,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 15.7,
+   "fell": [],
+   "result": "MISS",
+   "goal": false,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: shoot aim -0.36 m thr 2 -> kick",
+    "Attacker 2: kick-step +30 deg -> tap"
+   ],
+   "decide_ms": 105.4,
+   "first_p_goal": 0.688
+  },
+  {
+   "seed": 14,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 16.3,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": false,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: shoot aim +0.68 m thr 2 -> kick"
+   ],
+   "decide_ms": 101.1,
+   "first_p_goal": 0.562
+  },
+  {
+   "seed": 15,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 18.1,
+   "fell": [],
+   "result": "SAVED (stopped in the keeper's area)",
+   "goal": false,
+   "saved": true,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: shoot aim -0.68 m thr 2 -> kick"
+   ],
+   "decide_ms": 106.1,
+   "first_p_goal": 0.719
+  },
+  {
+   "seed": 16,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 58.9,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": false,
+   "calls": 6,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: dribble +0 deg -> tap",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> kick",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> kick",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> kick"
+   ],
+   "decide_ms": 91.5,
+   "first_p_goal": 0.656
+  },
+  {
+   "seed": 17,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 34.2,
+   "fell": [],
+   "result": "SAVED (stopped in the keeper's area)",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 4,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> kick"
+   ],
+   "decide_ms": 105.7,
+   "first_p_goal": 0.625
+  },
+  {
+   "seed": 18,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 38.1,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": true,
+   "calls": 4,
+   "plans": [
+    "Attacker 1: dribble +0 deg -> tap",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step +0 deg -> kick",
+    "Attacker 2: shoot aim -0.68 m thr 2 -> kick"
+   ],
+   "decide_ms": 101.5,
+   "first_p_goal": 0.625
+  },
+  {
+   "seed": 19,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 61.2,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 7,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: shoot aim +0.68 m thr 2 -> tap",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step -30 deg -> kick",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: dribble +80 deg -> tap"
+   ],
+   "decide_ms": 98.7,
+   "first_p_goal": 0.594
+  },
+  {
+   "seed": 20,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 30.5,
+   "fell": [],
+   "result": "SAVED",
+   "goal": false,
+   "saved": true,
+   "passed": false,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: shoot aim -0.36 m thr 2 -> tap",
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> kick"
+   ],
+   "decide_ms": 101.6,
+   "first_p_goal": 0.656
+  },
+  {
+   "seed": 21,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 29.1,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": false,
+   "calls": 5,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: kick-step -30 deg -> kick",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> kick",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> kick",
+    "Attacker 1: kick-step -30 deg -> kick"
+   ],
+   "decide_ms": 91.7,
+   "first_p_goal": 0.594
+  },
+  {
+   "seed": 22,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 17.0,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": true,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: shoot aim -0.68 m thr 2 -> tap",
+    "Attacker 2: kick-step +30 deg -> kick",
+    "Attacker 2: dribble +80 deg -> tap"
+   ],
+   "decide_ms": 97.2,
+   "first_p_goal": 0.562
+  },
+  {
+   "seed": 23,
+   "planner": "tree",
+   "keeper": "box",
+   "n_attackers": 2,
+   "seconds": 23.0,
+   "fell": [],
+   "result": "GOAL",
+   "goal": true,
+   "saved": false,
+   "passed": false,
+   "calls": 3,
+   "plans": [
+    "Attacker 1: kick-step +30 deg -> kick",
+    "Attacker 1: shoot aim -0.68 m thr 2 -> tap",
+    "Attacker 1: kick-step -30 deg -> kick"
+   ],
+   "decide_ms": 98.6,
+   "first_p_goal": 0.469
+  }
+ ]
+}

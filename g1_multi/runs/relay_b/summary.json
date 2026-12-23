@@ -1,0 +1,1065 @@
+{
+ "args": {
+  "n": 24,
+  "first_seed": 0,
+  "workers": 8,
+  "port": 5603,
+  "thr": 2.0,
+  "max_plans": 8,
+  "seconds": 110.0,
+  "out": "runs/relay_b"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 23.14,
+    "ball_stops": [
+     3.99,
+     -0.23
+    ],
+    "to_pass_target": 0.31
+   },
+   "seconds": 63.2,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.8,
+     "dist": 1.46
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.51,
+     "dist": 0.59
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 7.4,
+    "Robot 2": 4.5
+   },
+   "robot2_to_goal_line": 0.01,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 1,
+   "result": "Robot 2: no success after 8 plans",
+   "goal": false,
+   "passed": true,
+   "handover": {
+    "time": 23.14,
+    "ball_stops": [
+     3.31,
+     -0.5
+    ],
+    "to_pass_target": 1.03
+   },
+   "seconds": 100.9,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.75,
+     "dist": 1.6
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.55,
+     "dist": 0.43
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick",
+     "kick",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 4.7,
+    "Robot 2": 4.6
+   },
+   "robot2_to_goal_line": -2.06,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 2,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 14.64,
+    "ball_stops": [
+     3.84,
+     0.54
+    ],
+    "to_pass_target": 0.65
+   },
+   "seconds": 49.4,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.91,
+     "dist": 1.46
+    },
+    "Robot 2": {
+     "outcome": "touch",
+     "speed": 1.35,
+     "dist": 0.41
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 5.6,
+    "Robot 2": 4.2
+   },
+   "robot2_to_goal_line": -0.05,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 3,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 28.28,
+    "ball_stops": [
+     4.9,
+     -0.46
+    ],
+    "to_pass_target": 0.84
+   },
+   "seconds": 56.3,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.16,
+     "dist": 0.64
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.97,
+     "dist": 1.51
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 13.5,
+    "Robot 2": 2.4
+   },
+   "robot2_to_goal_line": 0.96,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 4,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 23.9,
+    "ball_stops": [
+     4.11,
+     0.48
+    ],
+    "to_pass_target": 0.49
+   },
+   "seconds": 49.8,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.9,
+     "dist": 1.17
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.65,
+     "dist": 1.11
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 7.7,
+    "Robot 2": 3.5
+   },
+   "robot2_to_goal_line": 0.49,
+   "fell": [
+    "Robot 2"
+   ],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 5,
+   "result": "Robot 1 fell",
+   "goal": false,
+   "passed": true,
+   "handover": {
+    "time": 22.12,
+    "ball_stops": [
+     3.34,
+     0.15
+    ],
+    "to_pass_target": 0.87
+   },
+   "seconds": 27.6,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.55,
+     "dist": 1.44
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 100.8,
+    "Robot 2": 4.4
+   },
+   "robot2_to_goal_line": 2.97,
+   "fell": [
+    "Robot 1"
+   ],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 6,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 21.4,
+    "ball_stops": [
+     4.05,
+     -0.43
+    ],
+    "to_pass_target": 0.46
+   },
+   "seconds": 52.5,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.05,
+     "dist": 1.72
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.19,
+     "dist": 1.02
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "dribble",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 9.6,
+    "Robot 2": 4.2
+   },
+   "robot2_to_goal_line": 0.71,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 7,
+   "result": "Robot 1 fell",
+   "goal": false,
+   "passed": false,
+   "handover": null,
+   "seconds": 18.2,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "miss",
+     "speed": 0.0,
+     "dist": 1.56
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": []
+   },
+   "wait_lean_deg": {
+    "Robot 2": 3.3
+   },
+   "robot2_to_goal_line": 3.68,
+   "fell": [
+    "Robot 1"
+   ],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 8,
+   "result": "Robot 2: no success after 8 plans",
+   "goal": false,
+   "passed": true,
+   "handover": {
+    "time": 16.92,
+    "ball_stops": [
+     5.0,
+     -0.99
+    ],
+    "to_pass_target": 1.28
+   },
+   "seconds": 103.8,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.15,
+     "dist": 0.89
+    },
+    "Robot 2": {
+     "outcome": "touch",
+     "speed": 0.65,
+     "dist": 0.27
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick",
+     "kick",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 7.4,
+    "Robot 2": 3.4
+   },
+   "robot2_to_goal_line": -1.93,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 9,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 34.64,
+    "ball_stops": [
+     3.36,
+     -0.29
+    ],
+    "to_pass_target": 0.89
+   },
+   "seconds": 57.9,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.54,
+     "dist": 1.3
+    },
+    "Robot 2": {
+     "outcome": "touch",
+     "speed": 1.42,
+     "dist": 0.58
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 13.4,
+    "Robot 2": 4.5
+   },
+   "robot2_to_goal_line": 0.33,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 10,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 17.82,
+    "ball_stops": [
+     3.15,
+     -0.51
+    ],
+    "to_pass_target": 1.17
+   },
+   "seconds": 54.9,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.83,
+     "dist": 1.66
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.31,
+     "dist": 0.52
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 7.2,
+    "Robot 2": 3.1
+   },
+   "robot2_to_goal_line": 0.32,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 11,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 13.66,
+    "ball_stops": [
+     3.87,
+     0.22
+    ],
+    "to_pass_target": 0.4
+   },
+   "seconds": 40.0,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.85,
+     "dist": 1.51
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.06,
+     "dist": 0.86
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 4.5,
+    "Robot 2": 3.7
+   },
+   "robot2_to_goal_line": 0.49,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 12,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 31.3,
+    "ball_stops": [
+     2.96,
+     -0.37
+    ],
+    "to_pass_target": 1.3
+   },
+   "seconds": 67.1,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.09,
+     "dist": 1.87
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.68,
+     "dist": 0.42
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 13.1,
+    "Robot 2": 5.8
+   },
+   "robot2_to_goal_line": 0.17,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 13,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 8.72,
+    "ball_stops": [
+     3.81,
+     -0.52
+    ],
+    "to_pass_target": 0.65
+   },
+   "seconds": 24.4,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.0,
+     "dist": 1.96
+    },
+    "Robot 2": {
+     "outcome": "miss",
+     "speed": 0.0,
+     "dist": 0.26
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 13.9,
+    "Robot 2": 2.7
+   },
+   "robot2_to_goal_line": 1.23,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 14,
+   "result": "Robot 2 fell",
+   "goal": false,
+   "passed": true,
+   "handover": {
+    "time": 22.94,
+    "ball_stops": [
+     4.11,
+     -0.14
+    ],
+    "to_pass_target": 0.17
+   },
+   "seconds": 58.6,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.02,
+     "dist": 1.77
+    },
+    "Robot 2": {
+     "outcome": "touch",
+     "speed": 1.47,
+     "dist": 0.99
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick",
+     "kick",
+     "dribble"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 12.6,
+    "Robot 2": 3.8
+   },
+   "robot2_to_goal_line": 0.32,
+   "fell": [
+    "Robot 2"
+   ],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 15,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 19.86,
+    "ball_stops": [
+     3.18,
+     -0.43
+    ],
+    "to_pass_target": 1.11
+   },
+   "seconds": 54.8,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "touch",
+     "speed": 1.39,
+     "dist": 1.85
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.83,
+     "dist": 1.32
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 6.8,
+    "Robot 2": 4.0
+   },
+   "robot2_to_goal_line": 0.69,
+   "fell": [
+    "Robot 2"
+   ],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 16,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 17.08,
+    "ball_stops": [
+     3.1,
+     -0.33
+    ],
+    "to_pass_target": 1.15
+   },
+   "seconds": 36.3,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.67,
+     "dist": 1.96
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.53,
+     "dist": 1.32
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 15.6,
+    "Robot 2": 2.3
+   },
+   "robot2_to_goal_line": 0.64,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 17,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 20.96,
+    "ball_stops": [
+     3.94,
+     0.12
+    ],
+    "to_pass_target": 0.28
+   },
+   "seconds": 40.2,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.97,
+     "dist": 1.33
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.62,
+     "dist": 0.62
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 12.8,
+    "Robot 2": 4.4
+   },
+   "robot2_to_goal_line": 0.47,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 18,
+   "result": "Robot 1: plan refused (planner: ValueError: no candidate touches the ball)",
+   "goal": false,
+   "passed": false,
+   "handover": null,
+   "seconds": 26.8,
+   "kicks": {},
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "dribble",
+     "refused",
+     "refused",
+     "refused"
+    ],
+    "Robot 2": []
+   },
+   "wait_lean_deg": {
+    "Robot 2": 5.8
+   },
+   "robot2_to_goal_line": 3.63,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 19,
+   "result": "time is up",
+   "goal": false,
+   "passed": true,
+   "handover": {
+    "time": 53.98,
+    "ball_stops": [
+     2.7,
+     -0.44
+    ],
+    "to_pass_target": 1.56
+   },
+   "seconds": 110.0,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.51,
+     "dist": 1.63
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "dribble",
+     "dribble",
+     "dribble",
+     "dribble"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 8.4,
+    "Robot 2": 3.7
+   },
+   "robot2_to_goal_line": 1.79,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 20,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 20.08,
+    "ball_stops": [
+     4.45,
+     -0.35
+    ],
+    "to_pass_target": 0.43
+   },
+   "seconds": 49.4,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 2.0,
+     "dist": 1.36
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 1.98,
+     "dist": 0.48
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 14.0,
+    "Robot 2": 4.2
+   },
+   "robot2_to_goal_line": 0.27,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 21,
+   "result": "GOAL",
+   "goal": true,
+   "passed": true,
+   "handover": {
+    "time": 20.86,
+    "ball_stops": [
+     3.93,
+     -0.95
+    ],
+    "to_pass_target": 0.99
+   },
+   "seconds": 61.5,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 1.85,
+     "dist": 1.6
+    },
+    "Robot 2": {
+     "outcome": "kick",
+     "speed": 2.36,
+     "dist": 0.64
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "kick"
+    ],
+    "Robot 2": [
+     "dribble",
+     "dribble",
+     "kick",
+     "kick"
+    ]
+   },
+   "wait_lean_deg": {
+    "Robot 1": 5.9,
+    "Robot 2": 3.8
+   },
+   "robot2_to_goal_line": 0.18,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 22,
+   "result": "Robot 1: plan refused (planner: ValueError: no candidate touches the ball)",
+   "goal": false,
+   "passed": false,
+   "handover": null,
+   "seconds": 26.3,
+   "kicks": {
+    "Robot 1": {
+     "outcome": "kick",
+     "speed": 4.81,
+     "dist": 1.98
+    }
+   },
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "kick",
+     "refused",
+     "refused",
+     "refused"
+    ],
+    "Robot 2": []
+   },
+   "wait_lean_deg": {
+    "Robot 2": 5.9
+   },
+   "robot2_to_goal_line": 3.66,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  },
+  {
+   "seed": 23,
+   "result": "Robot 1: plan refused (planner: ValueError: no candidate touches the ball)",
+   "goal": false,
+   "passed": false,
+   "handover": null,
+   "seconds": 27.2,
+   "kicks": {},
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble",
+     "dribble",
+     "refused",
+     "refused",
+     "refused"
+    ],
+    "Robot 2": []
+   },
+   "wait_lean_deg": {
+    "Robot 2": 3.9
+   },
+   "robot2_to_goal_line": 3.69,
+   "fell": [],
+   "robot2_touched_before_pass": false
+  }
+ ]
+}

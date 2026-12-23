@@ -1,0 +1,204 @@
+[
+ {
+  "seed": 0,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "Attacker 1 fell",
+  "fell": [
+   "Attacker 1"
+  ]
+ },
+ {
+  "seed": 1,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 2,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 3,
+  "robots_touch_s": 0.04,
+  "first_touch_s": 33.76,
+  "robot_keeper_s": 0.0,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 4,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 5,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 6,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 7,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 8,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 9,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "Attacker 1 fell",
+  "fell": [
+   "Attacker 1"
+  ]
+ },
+ {
+  "seed": 10,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "Attacker 2 fell",
+  "fell": [
+   "Attacker 2"
+  ]
+ },
+ {
+  "seed": 11,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 12,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 13,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 14,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 15,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 16,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 17,
+  "robots_touch_s": 0.8,
+  "first_touch_s": 8.76,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 18,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 19,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "Attacker 2 fell",
+  "fell": [
+   "Attacker 2"
+  ]
+ },
+ {
+  "seed": 20,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "Attacker 2 fell",
+  "fell": [
+   "Attacker 2"
+  ]
+ },
+ {
+  "seed": 21,
+  "robots_touch_s": 0.32,
+  "first_touch_s": 13.84,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 22,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED (stopped in the keeper's area)",
+  "fell": []
+ },
+ {
+  "seed": 23,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ }
+]

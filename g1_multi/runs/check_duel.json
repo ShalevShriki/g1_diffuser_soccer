@@ -1,0 +1,163 @@
+{
+ "summary": {
+  "game": "duel",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 0,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "CFgen",
+    "max_ball_speed": 1.03,
+    "strict_kick": false,
+    "ball_end": [
+     2.35,
+     0.14
+    ],
+    "ball_moved": 0.37
+   },
+   {
+    "robot": "robot1",
+    "source": "CFgen",
+    "max_ball_speed": 1.33,
+    "strict_kick": false,
+    "ball_end": [
+     1.65,
+     -0.05
+    ],
+    "ball_moved": 0.72
+   }
+  ],
+  "fell": [],
+  "touches": [
+   [
+    5.84,
+    "robot0"
+   ],
+   [
+    13.6,
+    "robot1"
+   ],
+   [
+    14.67,
+    "robot0"
+   ]
+  ],
+  "n_robots": 2,
+  "reference_source": "CFgen",
+  "sim_seconds": 20.0,
+  "wall_seconds": 9.3,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  }
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    5.5,
+    0.0
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.0,
+    0.0
+   ],
+   "dist": 1.99
+  },
+  {
+   "t": 0.38,
+   "msg": "robot1 guards its goal",
+   "spot": [
+    3.3,
+    0.0
+   ]
+  },
+  {
+   "t": 7.44,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "CFgen",
+   "max_ball_speed": 1.03,
+   "strict_kick": false,
+   "ball_end": [
+    2.35,
+    0.14
+   ],
+   "ball_moved": 0.37
+  },
+  {
+   "t": 7.44,
+   "msg": "robot1 kicks",
+   "goal": [
+    -1.15,
+    0.01
+   ],
+   "source": "CFgen",
+   "ball": [
+    2.35,
+    0.14
+   ],
+   "dist": 1.17
+  },
+  {
+   "t": 7.44,
+   "msg": "robot0 guards its goal",
+   "spot": [
+    1.05,
+    0.09
+   ]
+  },
+  {
+   "t": 15.28,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "CFgen",
+   "max_ball_speed": 1.33,
+   "strict_kick": false,
+   "ball_end": [
+    1.65,
+    -0.05
+   ],
+   "ball_moved": 0.72
+  },
+  {
+   "t": 15.28,
+   "msg": "robot0 approaches (ball 0.63 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.35,
+    -0.07
+   ]
+  },
+  {
+   "t": 15.28,
+   "msg": "robot1 guards its goal",
+   "spot": [
+    2.95,
+    -0.03
+   ]
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "duel",
+  "seconds": 20.0,
+  "reference_source": "CFgen",
+  "planner_addr": "",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "max_shots": 3,
+  "seed": 0,
+  "video": "",
+  "out": "runs/check_duel.json"
+ }
+}

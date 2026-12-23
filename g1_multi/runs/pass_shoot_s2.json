@@ -1,0 +1,254 @@
+{
+ "summary": {
+  "game": "pass_shoot",
+  "score": {
+   "0": 0,
+   "1": 0
+  },
+  "passes": {
+   "tried": 1,
+   "ok": 0
+  },
+  "kicks": [
+   {
+    "robot": "robot0",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.5,
+     0.0
+    ],
+    "ball_moved": 0.0,
+    "receiver": "robot1",
+    "pass_ok": false,
+    "dist_to_receiver": [
+     2.18,
+     2.18
+    ]
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 0.84,
+    "strict_kick": false,
+    "ball_end": [
+     1.81,
+     -0.0
+    ],
+    "ball_moved": 0.31
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.81,
+     -0.0
+    ],
+    "ball_moved": 0.0
+   },
+   {
+    "robot": "robot1",
+    "source": "Diffusion",
+    "max_ball_speed": 0.0,
+    "strict_kick": false,
+    "ball_end": [
+     1.81,
+     -0.0
+    ],
+    "ball_moved": 0.0
+   }
+  ],
+  "fell": [],
+  "touches": [
+   [
+    15.02,
+    "robot0"
+   ],
+   [
+    25.74,
+    "robot1"
+   ]
+  ],
+  "result": "no goal after 3 shots",
+  "shots": 3,
+  "n_robots": 2,
+  "reference_source": "Diffusion",
+  "sim_seconds": 64.6,
+  "wall_seconds": 37.0,
+  "fallbacks": {
+   "robot0": 0,
+   "robot1": 0
+  },
+  "video": "runs/pass_shoot_s2.mp4"
+ },
+ "events": [
+  {
+   "t": 0.38,
+   "msg": "phase 0: robot0 has the ball -> pass to robot1"
+  },
+  {
+   "t": 0.38,
+   "msg": "robot0 kicks",
+   "goal": [
+    2.57,
+    1.05
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.5,
+    0.0
+   ],
+   "dist": 1.49
+  },
+  {
+   "t": 13.68,
+   "msg": "kick result",
+   "robot": "robot0",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.5,
+    0.0
+   ],
+   "ball_moved": 0.0,
+   "receiver": "robot1",
+   "pass_ok": false,
+   "dist_to_receiver": [
+    2.18,
+    2.18
+   ]
+  },
+  {
+   "t": 13.68,
+   "msg": "phase 1: hand-over -> robot1 takes the ball, robot0 clears out"
+  },
+  {
+   "t": 13.68,
+   "msg": "robot1 kicks",
+   "goal": [
+    5.0,
+    0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.5,
+    0.0
+   ],
+   "dist": 2.18
+  },
+  {
+   "t": 26.98,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 0.84,
+   "strict_kick": false,
+   "ball_end": [
+    1.81,
+    -0.0
+   ],
+   "ball_moved": 0.31
+  },
+  {
+   "t": 26.98,
+   "msg": "shot 1 missed -> robot1 shoots again"
+  },
+  {
+   "t": 26.98,
+   "msg": "robot1 approaches (ball 0.42 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.51,
+    -0.0
+   ]
+  },
+  {
+   "t": 32.5,
+   "msg": "robot1 kicks",
+   "goal": [
+    5.31,
+    -0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.81,
+    -0.0
+   ],
+   "dist": 1.39
+  },
+  {
+   "t": 45.8,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.81,
+    -0.0
+   ],
+   "ball_moved": 0.0
+  },
+  {
+   "t": 45.8,
+   "msg": "shot 2 missed -> robot1 shoots again"
+  },
+  {
+   "t": 45.8,
+   "msg": "robot1 approaches (ball 0.30 m, kick range 0.8-2.3 m)",
+   "stance": [
+    0.51,
+    -0.0
+   ]
+  },
+  {
+   "t": 51.3,
+   "msg": "robot1 kicks",
+   "goal": [
+    5.31,
+    -0.0
+   ],
+   "source": "Diffusion",
+   "ball": [
+    1.81,
+    -0.0
+   ],
+   "dist": 1.32
+  },
+  {
+   "t": 64.6,
+   "msg": "kick result",
+   "robot": "robot1",
+   "source": "Diffusion",
+   "max_ball_speed": 0.0,
+   "strict_kick": false,
+   "ball_end": [
+    1.81,
+    -0.0
+   ],
+   "ball_moved": 0.0
+  },
+  {
+   "t": 64.6,
+   "msg": "trial over: no goal after 3 shots"
+  }
+ ],
+ "args": {
+  "n_robots": 2,
+  "game": "pass_shoot",
+  "seconds": 100.0,
+  "reference_source": "Diffusion",
+  "planner_addr": "127.0.0.1:5601",
+  "planner_addrs": null,
+  "dfu_mode": "direct",
+  "spacing": 4.0,
+  "rolling_friction": 0.0175,
+  "max_shots": 3,
+  "seed": 2,
+  "video": "runs/pass_shoot_s2.mp4",
+  "out": "runs/pass_shoot_s2.json"
+ }
+}

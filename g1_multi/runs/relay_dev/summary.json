@@ -1,0 +1,34 @@
+{
+ "args": {
+  "n": 1,
+  "first_seed": 0,
+  "workers": 1,
+  "port": 5603,
+  "thr": 2.0,
+  "max_plans": 8,
+  "seconds": 110.0,
+  "out": "runs/relay_dev"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "result": "Robot 1 fell",
+   "goal": false,
+   "passed": false,
+   "handover": null,
+   "seconds": 18.5,
+   "kicks": {},
+   "plans": {
+    "Robot 1": [
+     "dribble",
+     "dribble"
+    ],
+    "Robot 2": []
+   },
+   "fell": [
+    "Robot 1"
+   ],
+   "robot2_touched_before_pass": false
+  }
+ ]
+}

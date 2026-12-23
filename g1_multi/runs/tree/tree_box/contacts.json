@@ -1,0 +1,196 @@
+[
+ {
+  "seed": 0,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.08,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 1,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.36,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 2,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.2,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 3,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 4,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 5,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 6,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "GOAL",
+  "fell": []
+ },
+ {
+  "seed": 7,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.72,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 8,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 9,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 10,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 2.2,
+  "result": "Attacker 1 fell",
+  "fell": [
+   "Attacker 1"
+  ]
+ },
+ {
+  "seed": 11,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 12,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 13,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "GOAL",
+  "fell": []
+ },
+ {
+  "seed": 14,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.72,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 15,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 2.08,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 16,
+  "robots_touch_s": 0.24,
+  "first_touch_s": 9.64,
+  "robot_keeper_s": 0.2,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 17,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 1.12,
+  "result": "MISS",
+  "fell": []
+ },
+ {
+  "seed": 18,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 19,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 20,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.04,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 21,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.08,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 22,
+  "robots_touch_s": 0.88,
+  "first_touch_s": 19.56,
+  "robot_keeper_s": 0.0,
+  "result": "SAVED",
+  "fell": []
+ },
+ {
+  "seed": 23,
+  "robots_touch_s": 0.0,
+  "first_touch_s": null,
+  "robot_keeper_s": 0.0,
+  "result": "MISS",
+  "fell": []
+ }
+]
